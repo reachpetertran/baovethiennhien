@@ -70,7 +70,7 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
         ten_en: "Level C – grades 4–5 (batch 1)"
         bai:
           - [dn-01, "Mưa rơi đi đâu?", "Đo lượng mưa bằng chai và ghi 1 tuần", "Where does the rain go?", "Measure rainfall with a bottle and record it for a week"]
-          - [dn-02, "Nước bốc hơi nhanh khi nào?", "So sánh 3 đĩa nước và nói điều gì làm nước bay hơi nhanh", "When does water evaporate fastest?", "Compare 3 dishes of water and say what speeds evaporation"]
+          - [dn-02, "Mưa xuống sân xi măng và đất vườn: nước đi đâu?", "Đo nước chảy tràn ở 2 khay và nói vì sao đất có cây giữ nước tốt hơn", "Rain on concrete and on garden soil: where does the water go?", "Measure run-off from 2 trays and say why soil with plants holds water better"]
           - [dn-03, "Đất nhà mình gồm những gì?", "Lắng đất trong lọ và gọi tên các lớp", "What is our soil made of?", "Settle soil in a jar and name the layers"]
           - [dn-04, "Gió và mùa: bảng thời tiết 7 ngày", "Ghi bảng thời tiết 7 ngày và tìm 1 quy luật", "Wind and seasons: a 7-day weather chart", "Keep a 7-day weather chart and find 1 pattern"]
   - so: 2
