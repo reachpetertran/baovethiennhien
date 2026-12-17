@@ -369,8 +369,9 @@ def build(out, preview):
         body = body.replace('</h1>', '</h1>' + nut, 1) if b.md.startswith('# ') else f'<h1>{e(b.title)}</h1>{nut}{body}'
         hinh = khoi_hinh(b.id, b.lang)
         if hinh:
-            moc = '<p><strong>Talk (' if en else '<p><strong>Nói ('
-            body = body.replace(moc, hinh + moc, 1) if moc in body else body + hinh
+            mocs = ['<p><strong>Talk (', '<p><strong>Try this week'] if en else ['<p><strong>Nói (', '<p><strong>Thử trong tuần']
+            moc = next((m for m in mocs if m in body), None)
+            body = body.replace(moc, hinh + moc, 1) if moc else body + hinh
         body = f'<article class="lesson">{body}</article>'
         if nl:
             n = next((n for n in nhom if any(x[0] == b.id for x in n['bai'])), None)

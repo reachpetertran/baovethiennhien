@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 4,
+ "so_bai": 8,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -63,6 +63,66 @@
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-04/"
+  },
+  {
+   "id": "nl-1/nl-01",
+   "khoa": "nl-1",
+   "cap": null,
+   "tieu_de": "Thiên nhiên là hạ tầng sức khỏe của nhà mình",
+   "mo_ta": "Nước, không khí, đất và cây đi qua nhà mình mỗi ngày. Giữ chúng sạch là giữ sức khỏe và tiền thuốc.",
+   "muc_tieu": [
+    "Kể được 3 thứ nhà mình nhận từ thiên nhiên mỗi ngày và chọn 1 việc nhỏ trong tuần để giữ thứ đó"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-01/"
+  },
+  {
+   "id": "nl-1/nl-02",
+   "khoa": "nl-1",
+   "cap": null,
+   "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+   "mo_ta": "Vẽ sơ đồ nước vào và ra khỏi nhà, biết quy chuẩn nước sinh hoạt hiện hành và hỏi đúng người.",
+   "muc_tieu": [
+    "Vẽ được sơ đồ nước vào và ra khỏi nhà mình và ghi được 1 câu hỏi cần hỏi đơn vị cấp nước"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-02/"
+  },
+  {
+   "id": "nl-1/nl-03",
+   "khoa": "nl-1",
+   "cap": null,
+   "tieu_de": "Không khí trong nhà và ngoài phố",
+   "mo_ta": "Đọc chỉ số VN_AQI theo màu, biết khuyến nghị chính thức cho từng mức, và nhận ra nguồn ô nhiễm ngay trong nhà.",
+   "muc_tieu": [
+    "Đọc được mức VN_AQI theo màu và nói được việc nên làm ở mức đó cho người bình thường và nhóm nhạy cảm"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-03/"
+  },
+  {
+   "id": "nl-1/nl-04",
+   "khoa": "nl-1",
+   "cap": null,
+   "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+   "mo_ta": "Ba câu hỏi trước khi tin hoặc chia sẻ một tin môi trường, cùng phương pháp hỏi nguồn của hocsauhocrong.com.",
+   "muc_tieu": [
+    "Hỏi được 3 câu (Ai nói? Bằng chứng đâu? Còn ai nói khác?) với 1 tin môi trường và ghi lại quyết định tin hay chưa tin"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-04/"
   }
  ]
 }
