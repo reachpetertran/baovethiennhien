@@ -1,0 +1,153 @@
+# Khung nội dung baovethiennhien.com – v2, Peter chốt hướng 17/12/2026.
+# Danh sách bài là DỰ KIẾN. Mỗi bài: [mã, tên Việt, "làm được" Việt, tên Anh, "làm được" Anh]
+
+nhom:  # Phần 1 – Nhà mình và thiên nhiên (người lớn). Mỗi bài Peter duyệt riêng (duyet_ngay).
+  - so: 1
+    slug: goc-nhin-nen-tang
+    slug_en: foundations
+    ten: "Góc nhìn nền tảng"
+    ten_en: "Foundations"
+    mo_ta: "Vì sao giữ gìn thiên nhiên thực chất là giữ sức khỏe, nguồn nước, không khí và sự an toàn của nhà mình."
+    mo_ta_en: "Why caring for nature is, in practice, caring for your family's health, water, air and safety."
+    bai:
+      - [nl-01, "Thiên nhiên là hạ tầng sức khỏe của nhà mình", "Kể được 3 thứ nhà mình nhận từ thiên nhiên mỗi ngày", "Nature is your family's health infrastructure", "Name 3 things your home gets from nature every day"]
+      - [nl-02, "Nước nhà mình từ đâu tới, đi đâu", "Vẽ được đường đi của nước vào và ra khỏi nhà", "Where your water comes from and goes", "Draw how water enters and leaves your home"]
+      - [nl-03, "Không khí trong nhà và ngoài phố", "Đọc được chỉ số chất lượng không khí và biết khi nào đóng cửa", "Air indoors and on the street", "Read an air quality index and know when to close windows"]
+      - [nl-04, "Đọc tin môi trường: ai nói, bằng chứng đâu", "Hỏi 3 câu trước khi tin hoặc chia sẻ một tin môi trường", "Reading environment news: who says it, where is the evidence", "Ask 3 questions before believing or sharing an environment story"]
+  - so: 2
+    slug: an-uong-sinh-hoat-tieu-dung
+    slug_en: everyday-living
+    ten: "Ăn uống, sinh hoạt, tiêu dùng"
+    ten_en: "Food, home and shopping"
+    mo_ta: "Bớt nhựa dùng một lần, chọn vật liệu an toàn, xử lý rác và nước thải ngay tại nhà."
+    mo_ta_en: "Less single-use plastic, safer materials, handling waste and wastewater at home."
+    bai:
+      - [nl-05, "Bớt nhựa dùng một lần ở bếp và khi đi chợ", "Thay được 2 món nhựa dùng một lần trong tuần", "Less single-use plastic in the kitchen and at the market", "Replace 2 single-use plastic items this week"]
+      - [nl-06, "Chọn hộp, chai, dụng cụ đựng thức ăn", "Đọc được ký hiệu trên đồ nhựa và biết món nào không nên hâm nóng", "Choosing food containers and bottles", "Read the codes on plastics and know which not to heat"]
+      - [nl-07, "Phân loại rác ở nhà theo 3 nhóm", "Chia rác nhà mình đúng 3 nhóm theo quy định", "Sorting household waste into 3 groups", "Sort your household waste into the 3 legal groups"]
+      - [nl-08, "Dầu mỡ, nước thải bếp và đường cống nhà mình", "Xử lý dầu ăn thừa không đổ xuống cống", "Cooking oil, kitchen wastewater and your drains", "Dispose of used cooking oil without pouring it down the drain"]
+  - so: 3
+    slug: moi-truong-quanh-nha
+    slug_en: around-home-and-work
+    ten: "Môi trường quanh nhà, nơi làm việc"
+    ten_en: "Around home and work"
+    mo_ta: "Nhận ra các nguồn ô nhiễm thường gặp và cách tự bảo vệ bản thân, con nhỏ."
+    mo_ta_en: "Spotting common pollution sources and how to protect yourself and young children."
+    bai:
+      - [nl-09, "Tiếng ồn và giấc ngủ của cả nhà", "Tìm 2 nguồn ồn trong nhà và giảm được 1", "Noise and your family's sleep", "Find 2 noise sources at home and reduce 1"]
+      - [nl-10, "Bụi mịn: khi nào đóng cửa, khi nào đeo khẩu trang", "Quyết định được việc ra ngoài theo chỉ số bụi mịn", "Fine dust: when to close windows, when to wear a mask", "Decide on going out using the fine-dust index"]
+      - [nl-11, "Hóa chất trong nhà: cất, dán nhãn, xa tầm tay trẻ", "Kiểm 1 lượt tủ hóa chất trong nhà theo danh sách", "Chemicals at home: store, label, keep away from children", "Check your home's chemical cupboard with a checklist"]
+      - [nl-12, "Sống gần xưởng, ruộng phun thuốc: tự bảo vệ thế nào", "Có kế hoạch 3 bước cho ngày có mùi lạ hoặc phun thuốc", "Living near workshops or sprayed fields", "Have a 3-step plan for days with odours or spraying"]
+  - so: 4
+    slug: thoi-quen-ben-vung
+    slug_en: lasting-habits
+    ten: "Thói quen bền vững dài hạn"
+    ten_en: "Lasting habits"
+    mo_ta: "Tiết kiệm năng lượng, tôn trọng đa dạng sinh học, giữ cảnh quan sạch và truyền thói quen tử tế cho con."
+    mo_ta_en: "Saving energy, respecting biodiversity, keeping places clean and passing kind habits to children."
+    bai:
+      - [nl-13, "Tiết kiệm điện: chỗ nào thật sự tốn tiền", "Tìm được 2 thiết bị tốn điện nhất nhà", "Saving electricity: what really costs money", "Find the 2 most power-hungry appliances at home"]
+      - [nl-14, "Đa dạng sinh học ngay ở khu nhà mình", "Ghi được 10 loài cây, con quanh nhà trong 2 tuần", "Biodiversity around your own home", "Record 10 plants and animals near home in 2 weeks"]
+      - [nl-15, "Đi chơi mà vẫn để cảnh quan sạch", "Chuẩn bị bộ đồ đi chơi không để lại rác", "Enjoying the outdoors and leaving it clean", "Pack a no-trace outing kit"]
+      - [nl-16, "Truyền thói quen tử tế với tự nhiên cho con", "Chọn 1 thói quen làm cùng con trong 4 tuần", "Passing kind habits towards nature to your child", "Pick 1 habit to practise with your child for 4 weeks"]
+
+mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
+  - so: 1
+    slug: dat-nuoc-troi
+    slug_en: earth-water-sky
+    tien_to: dn-
+    lop: m-1
+    ten: "Đất, nước, trời"
+    ten_en: "Earth, water, sky"
+    bac: "C–E (lớp 4–12)"
+    bac_en: "C–E (grades 4–12)"
+    mo_ta: "Mưa, sông, đất, gió và mùa, học bằng đo đạc và quan sát ở nhà."
+    mo_ta_en: "Rain, rivers, soil, wind and seasons, learned by measuring and observing at home."
+    gioi_thieu: "Địa lý tự nhiên bắt đầu từ cái chai hứng mưa trên ban công. Con đo, ghi, so sánh, rồi mới nối với bản đồ và mùa của Việt Nam."
+    gioi_thieu_en: "Physical geography starts with a bottle catching rain on the balcony. Your child measures, records and compares, then links it to Vietnam's map and seasons."
+    cap:
+      - ten: "Bậc C – lớp 4–5 (đợt 1)"
+        ten_en: "Level C – grades 4–5 (batch 1)"
+        bai:
+          - [dn-01, "Mưa rơi đi đâu?", "Đo lượng mưa bằng chai và ghi 1 tuần", "Where does the rain go?", "Measure rainfall with a bottle and record it for a week"]
+          - [dn-02, "Nước bốc hơi nhanh khi nào?", "So sánh 3 đĩa nước và nói điều gì làm nước bay hơi nhanh", "When does water evaporate fastest?", "Compare 3 dishes of water and say what speeds evaporation"]
+          - [dn-03, "Đất nhà mình gồm những gì?", "Lắng đất trong lọ và gọi tên các lớp", "What is our soil made of?", "Settle soil in a jar and name the layers"]
+          - [dn-04, "Gió và mùa: bảng thời tiết 7 ngày", "Ghi bảng thời tiết 7 ngày và tìm 1 quy luật", "Wind and seasons: a 7-day weather chart", "Keep a 7-day weather chart and find 1 pattern"]
+  - so: 2
+    slug: so-thien-nhien
+    slug_en: nature-notebook
+    tien_to: tn-
+    lop: m-2
+    ten: "Nhìn kỹ – Sổ thiên nhiên"
+    ten_en: "Look closely – Nature notebook"
+    bac: "B–C (lớp 1–5)"
+    bac_en: "B–C (grades 1–5)"
+    mo_ta: "Một chỗ quen, quay lại nhiều lần: vẽ, đếm, nghe, ghi."
+    mo_ta_en: "One familiar spot, visited again and again: draw, count, listen, record."
+    gioi_thieu: "Tiếp xúc và vẻ đẹp là hai lối vào giúp trẻ gắn bó với thiên nhiên. Mạch này dùng sổ giấy, không cần ứng dụng."
+    gioi_thieu_en: "Contact and beauty are two pathways that help children connect with nature. This strand uses a paper notebook, no apps."
+  - so: 3
+    slug: nhan-ai-dong-vat
+    slug_en: kindness-to-animals
+    tien_to: dv-
+    lop: m-3
+    ten: "Nhân ái với động vật"
+    ten_en: "Kindness to animals"
+    bac: "B–C (lớp 1–5)"
+    bac_en: "B–C (grades 1–5)"
+    mo_ta: "Vật nuôi, côn trùng, chim quanh nhà: nhìn mà không bắt, hiểu con vật cần gì."
+    mo_ta_en: "Pets, insects and birds near home: watch without catching, understand what animals need."
+    gioi_thieu: "Lòng trắc ẩn với con vật nhỏ quanh nhà là bước đầu của bảo vệ thiên nhiên."
+    gioi_thieu_en: "Compassion for small animals near home is the first step in caring for nature."
+  - so: 4
+    slug: loai-viet-nam
+    slug_en: vietnam-species
+    tien_to: lo-
+    lop: m-4
+    ten: "Loài đặc trưng Việt Nam"
+    ten_en: "Species of Vietnam"
+    bac: "C–D (lớp 4–9)"
+    bac_en: "C–D (grades 4–9)"
+    mo_ta: "Mỗi loài một thẻ và một buổi 20 phút: sống ở đâu, ăn gì, vì sao cần giữ."
+    mo_ta_en: "One card and one 20-minute session per species: where it lives, what it eats, why it matters."
+    gioi_thieu: "Danh sách loài đang được đối chiếu với nguồn khoa học trước khi viết. Hình đều tự vẽ."
+    gioi_thieu_en: "The species list is being checked against scientific sources before writing. All pictures are hand-drawn."
+  - so: 5
+    slug: he-sinh-thai
+    slug_en: ecosystems
+    tien_to: st-
+    lop: m-5
+    ten: "Sống cùng nhau – hệ sinh thái"
+    ten_en: "Living together – ecosystems"
+    bac: "C–E (lớp 4–12)"
+    bac_en: "C–E (grades 4–12)"
+    mo_ta: "Chuỗi thức ăn, loài bản địa và loài ngoại lai, một mảnh vườn là một hệ."
+    mo_ta_en: "Food chains, native and introduced species, a garden as a system."
+    gioi_thieu: "Từ một chậu cây đến một khu rừng: các loài phụ thuộc nhau thế nào."
+    gioi_thieu_en: "From a plant pot to a forest: how species depend on each other."
+  - so: 6
+    slug: nha-minh-nhe-tay
+    slug_en: gentle-home
+    tien_to: nh-
+    lop: m-6
+    ten: "Nhà mình nhẹ tay"
+    ten_en: "A gentle home"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
+    mo_ta: "Nước, rác, đồ dùng trong nhà: bản cho trẻ của phần Nhà mình và thiên nhiên."
+    mo_ta_en: "Water, waste and things at home: the children's version of Home and nature."
+    gioi_thieu: "Con làm cùng bố mẹ những việc nhỏ trong nhà, đo được, thấy được."
+    gioi_thieu_en: "Small, measurable things your child does with you at home."
+  - so: 7
+    slug: khoa-hoc-cong-dan
+    slug_en: citizen-science
+    tien_to: kc-
+    lop: m-7
+    ten: "Nhà khoa học công dân"
+    ten_en: "Citizen scientists"
+    bac: "D–E (lớp 6–12)"
+    bac_en: "D–E (grades 6–12)"
+    mo_ta: "Ghi dữ liệu, đếm chim, so sánh mùa; dùng ứng dụng thì ẩn vị trí."
+    mo_ta_en: "Record data, count birds, compare seasons; hide locations when using apps."
+    gioi_thieu: "Trẻ dưới 13 tuổi dùng sổ giấy. Từ lớp 6 có thể dùng ứng dụng nhận dạng loài không chia sẻ dữ liệu mặc định, có bố mẹ đi cùng."
+    gioi_thieu_en: "Children under 13 use a paper notebook. From grade 6 they may use a species app that shares no data by default, with a parent."
