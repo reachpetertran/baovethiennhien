@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 12,
+ "so_bai": 20,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -95,6 +95,36 @@
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-05/"
   },
   {
+   "id": "nl-3/nl-09",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Tiếng ồn và giấc ngủ của cả nhà",
+   "mo_ta": "Mức ồn ban đêm theo quy chuẩn và theo WHO, cách tìm nguồn ồn trong nhà và giảm được một nguồn mà không tốn nhiều tiền.",
+   "muc_tieu": [
+    "Tìm được 2 nguồn ồn ảnh hưởng giấc ngủ trong nhà và giảm được 1 nguồn trong 1 tuần"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-09/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-09/"
+  },
+  {
+   "id": "nl-4/nl-13",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Tiết kiệm điện: chỗ nào thật sự tốn tiền",
+   "mo_ta": "Đọc hóa đơn theo 5 bậc giá điện mới, tìm 2 thiết bị ngốn điện nhất nhà, và vì sao bớt vài chục kWh cuối tháng lại tiết kiệm nhiều nhất.",
+   "muc_tieu": [
+    "Đọc được hóa đơn điện để biết nhà mình đang ở bậc giá nào và chọn được 1 thiết bị để giảm giờ dùng"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-13/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-13/"
+  },
+  {
    "id": "nl-1/nl-02",
    "khoa": "nl-1",
    "cap": null,
@@ -123,6 +153,36 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-06/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-06/"
+  },
+  {
+   "id": "nl-3/nl-10",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Bụi mịn: khi nào đóng cửa, khi nào đeo khẩu trang",
+   "mo_ta": "Một bảng quyết định cho ngày bụi mịn: đóng cửa lúc nào, ai nên ở trong nhà, khẩu trang nào chắn được bụi mịn, và vì sao khẩu trang vải không đủ.",
+   "muc_tieu": [
+    "Dùng bảng quyết định để chọn việc đóng cửa, ra ngoài và loại khẩu trang cho từng người trong nhà ở một ngày cụ thể"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-10/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-10/"
+  },
+  {
+   "id": "nl-4/nl-14",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+   "mo_ta": "Đa dạng sinh học bắt đầu từ chậu cây, bờ tường, gốc cây đầu ngõ. Ba việc nhỏ: chừa chỗ cho loài nhỏ, trồng cây quen, và không thả vật nuôi ra tự nhiên.",
+   "muc_tieu": [
+    "Đếm được số loài sinh vật nhìn thấy quanh nhà trong 10 phút và làm 1 việc để giữ chỗ sống cho chúng"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-14/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-14/"
   },
   {
    "id": "nl-1/nl-03",
@@ -155,6 +215,36 @@
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-07/"
   },
   {
+   "id": "nl-3/nl-11",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Hóa chất trong nhà: cất, dán nhãn, xa tầm tay trẻ",
+   "mo_ta": "Một lượt kiểm tủ hóa chất trong 15 phút: thuốc diệt côn trùng, chất tẩy rửa, dầu hỏa, thuốc men. Giữ bao bì gốc, không sang chai nước, cất cao hoặc khóa.",
+   "muc_tieu": [
+    "Kiểm 1 lượt mọi chỗ cất hóa chất trong nhà theo danh sách 6 điểm và sửa ít nhất 1 lỗi"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-11/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-11/"
+  },
+  {
+   "id": "nl-4/nl-15",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Đi chơi để lại cảnh quan sạch",
+   "mo_ta": "Một danh sách chuẩn bị cho chuyến đi biển, đi núi, đi công viên cùng con: mang rác về, đi trên lối có sẵn, nhìn mà không bẻ, không cho thú hoang ăn, giữ an toàn ở mép nước.",
+   "muc_tieu": [
+    "Chuẩn bị được túi đi chơi theo danh sách 5 món và đưa cả nhà về với túi rác của mình"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-15/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-15/"
+  },
+  {
    "id": "nl-1/nl-04",
    "khoa": "nl-1",
    "cap": null,
@@ -183,6 +273,36 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-08/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-08/"
+  },
+  {
+   "id": "nl-3/nl-12",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Sống gần xưởng, ruộng phun thuốc: tự bảo vệ thế nào",
+   "mo_ta": "Nhận ra lúc nào mùi, khói, bụi hay thuốc phun bay sang nhà mình; việc gia đình tự làm được ngay; và cách ghi nhận, phản ánh qua kênh chính thức.",
+   "muc_tieu": [
+    "Lập được sổ ghi nhận 1 tuần (ngày, giờ, hiện tượng, hướng gió) và làm được 3 việc tự bảo vệ cho trẻ nhỏ"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-12/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-12/"
+  },
+  {
+   "id": "nl-4/nl-16",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+   "mo_ta": "Nghiên cứu cho thấy trẻ gắn bó với thiên nhiên qua tiếp xúc, cảm xúc, ý nghĩa, lòng trắc ẩn và vẻ đẹp, hơn là qua học thuộc kiến thức. Năm việc bố mẹ làm được mỗi tuần.",
+   "muc_tieu": [
+    "Lên được lịch 1 tháng, mỗi tuần 1 việc theo 5 lối vào gắn bó với thiên nhiên"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-16/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/"
   }
  ]
 }
