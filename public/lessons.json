@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 32,
+ "so_bai": 36,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -363,6 +363,66 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-16/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/"
+  },
+  {
+   "id": "nh-b/nh-01",
+   "khoa": "nh-b",
+   "cap": 1,
+   "tieu_de": "Vòi nước mở 1 phút chảy ra bao nhiêu?",
+   "mo_ta": "Hứng nước vòi chảy trong 1 phút, đong bằng chai 1 lít, rồi so với cách đánh răng bằng cốc.",
+   "muc_tieu": [
+    "Đong được số lít nước vòi chảy trong 1 phút và nói được 1 cách bớt nước khi đánh răng"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-01/"
+  },
+  {
+   "id": "nh-b/nh-02",
+   "khoa": "nh-b",
+   "cap": 1,
+   "tieu_de": "Rác nhà mình chia thành mấy nhóm?",
+   "mo_ta": "Xếp 9 món đồ bỏ đi đã rửa sạch vào 3 nhóm rác, rồi dán hình cho 3 chỗ đựng ở bếp.",
+   "muc_tieu": [
+    "Xếp đúng ít nhất 7 trong 9 món đồ vào 3 nhóm rác và nói được tên 3 nhóm"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-02/"
+  },
+  {
+   "id": "nh-b/nh-03",
+   "khoa": "nh-b",
+   "cap": 1,
+   "tieu_de": "Phòng không người, đèn có sáng không?",
+   "mo_ta": "Đi một vòng quanh nhà, đếm đèn và quạt đang bật ở phòng không có ai, rồi nhờ người lớn tắt.",
+   "muc_tieu": [
+    "Đếm và ghi được số đèn, quạt đang bật ở phòng không người qua 2 lần đi vòng quanh nhà"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-03/"
+  },
+  {
+   "id": "nh-b/nh-04",
+   "khoa": "nh-b",
+   "cap": 1,
+   "tieu_de": "Một tuần nhà mình mang về bao nhiêu túi ni lông?",
+   "mo_ta": "Đếm túi ni lông mang về nhà trong 7 ngày, rồi chọn 1 cách để tuần sau mang về ít hơn.",
+   "muc_tieu": [
+    "Ghi được số túi ni lông mỗi ngày trong 7 ngày, cộng tổng, và chọn được 1 cách để tuần sau ít hơn"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-04/"
   },
   {
    "id": "dv-b/dv-01",
