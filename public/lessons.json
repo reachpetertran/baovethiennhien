@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 20,
+ "so_bai": 28,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -303,6 +303,126 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-16/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/"
+  },
+  {
+   "id": "dv-b/dv-01",
+   "khoa": "dv-b",
+   "cap": 1,
+   "tieu_de": "Đàn kiến đi đâu?",
+   "mo_ta": "Đặt một mẩu cơm nhỏ, theo dõi đàn kiến tìm đến và khiêng về tổ mà không chạm vào kiến, rồi vẽ đường kiến đi.",
+   "muc_tieu": [
+    "Vẽ được đường kiến đi từ mẩu thức ăn về tổ và nói được 1 việc kiến làm khi gặp nhau"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-01/"
+  },
+  {
+   "id": "dv-b/dv-02",
+   "khoa": "dv-b",
+   "cap": 1,
+   "tieu_de": "Con vật nhà mình cần gì mỗi ngày?",
+   "mo_ta": "Lập bảng 5 nhu cầu của một con vật nuôi (ăn, uống, chỗ mát, nghỉ, chơi) và nhận một việc chăm sóc nhỏ trong tuần.",
+   "muc_tieu": [
+    "Kể đủ 5 nhu cầu của một con vật nuôi và làm được 1 việc chăm sóc nhỏ mỗi ngày trong 1 tuần"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-02/"
+  },
+  {
+   "id": "dv-b/dv-03",
+   "khoa": "dv-b",
+   "cap": 1,
+   "tieu_de": "Chim đến sân nhà mình lúc nào?",
+   "mo_ta": "Ngồi yên bên cửa sổ hoặc ban công 10 phút, đếm chim bằng gạch, ghi giờ, so sánh buổi sáng và buổi chiều.",
+   "muc_tieu": [
+    "Ghi được số chim bằng gạch đếm ở 2 buổi khác nhau và nói buổi nào nhiều chim hơn"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-03/"
+  },
+  {
+   "id": "dv-b/dv-04",
+   "khoa": "dv-b",
+   "cap": 1,
+   "tieu_de": "Dưới chậu cây có ai ở?",
+   "mo_ta": "Người lớn nhấc nhẹ một chậu cây hoặc viên gạch trong vườn, con nhìn và vẽ những con vật nhỏ sống bên dưới, rồi đặt lại đúng chỗ cũ.",
+   "muc_tieu": [
+    "Vẽ được ít nhất 2 con vật nhỏ sống dưới chậu và nói được vì sao chúng chọn chỗ đó"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-04/"
+  },
+  {
+   "id": "tn-b/tn-01",
+   "khoa": "tn-b",
+   "cap": 1,
+   "tieu_de": "Ô đất một mét vuông có những ai?",
+   "mo_ta": "Chọn một ô nhỏ ở sân hoặc chậu cây lớn, nhìn kỹ 10 phút, đếm và vẽ những gì sống ở đó vào sổ thiên nhiên.",
+   "muc_tieu": [
+    "Đếm và vẽ được ít nhất 5 thứ sống trong ô 1 m² vào sổ, mỗi thứ ghi 1 từ tả"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/so-thien-nhien/tn-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-01/"
+  },
+  {
+   "id": "tn-b/tn-02",
+   "khoa": "tn-b",
+   "cap": 1,
+   "tieu_de": "Lá cây giống và khác nhau thế nào?",
+   "mo_ta": "Nhặt lá rụng của cây quen, in vân lá bằng bút màu, rồi xếp lá theo hình dạng và mép lá.",
+   "muc_tieu": [
+    "Xếp được 5 chiếc lá thành 2 nhóm theo một đặc điểm con tự chọn và nói được đặc điểm đó"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/so-thien-nhien/tn-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-02/"
+  },
+  {
+   "id": "tn-b/tn-03",
+   "khoa": "tn-b",
+   "cap": 1,
+   "tieu_de": "Ngồi yên 5 phút: con nghe được mấy tiếng?",
+   "mo_ta": "Vẽ bản đồ âm thanh: ngồi yên ngoài trời 5 phút, đánh dấu mỗi tiếng nghe được và chia thành tiếng của thiên nhiên và tiếng của người.",
+   "muc_tieu": [
+    "Vẽ được bản đồ âm thanh có ít nhất 5 tiếng và chia đúng tiếng thiên nhiên với tiếng do người làm ra"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/so-thien-nhien/tn-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-03/"
+  },
+  {
+   "id": "tn-b/tn-04",
+   "khoa": "tn-b",
+   "cap": 1,
+   "tieu_de": "Cây nhà mình thay đổi thế nào sau 1 tuần?",
+   "mo_ta": "Chọn một cây trong nhà hoặc ngoài sân, vẽ và đo nó hôm nay, rồi quay lại sau 7 ngày để so: lá mới, nụ, chiều cao.",
+   "muc_tieu": [
+    "Ghi được 2 lần quan sát cùng một cây cách nhau 7 ngày và nói được ít nhất 1 điểm đã thay đổi"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/so-thien-nhien/tn-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-04/"
   }
  ]
 }

@@ -86,6 +86,14 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     mo_ta_en: "One familiar spot, visited again and again: draw, count, listen, record."
     gioi_thieu: "Tiếp xúc và vẻ đẹp là hai lối vào giúp trẻ gắn bó với thiên nhiên. Mạch này dùng sổ giấy, không cần ứng dụng."
     gioi_thieu_en: "Contact and beauty are two pathways that help children connect with nature. This strand uses a paper notebook, no apps."
+    cap:
+      - ten: "Bậc B – lớp 1–3 (đợt 2)"
+        ten_en: "Level B – grades 1–3 (batch 2)"
+        bai:
+          - [tn-01, "Ô đất một mét vuông có những ai?", "Đếm và vẽ 5 thứ sống trong ô 1 m²", "Who lives in one square metre?", "Count and draw 5 living things in a 1 m² patch"]
+          - [tn-02, "Lá cây giống và khác nhau thế nào?", "Xếp 5 chiếc lá thành 2 nhóm và nói cách chia", "How are leaves alike and different?", "Sort 5 leaves into 2 groups and name the rule"]
+          - [tn-03, "Ngồi yên 5 phút: con nghe được mấy tiếng?", "Vẽ bản đồ âm thanh 5 tiếng, chia tiếng thiên nhiên và tiếng người", "Sit still for 5 minutes: how many sounds?", "Draw a 5-sound map, nature vs human sounds"]
+          - [tn-04, "Cây nhà mình thay đổi thế nào sau 1 tuần?", "Ghi 2 lần quan sát cách nhau 7 ngày, nói 1 thay đổi", "How does our plant change in a week?", "Record 2 observations 7 days apart and name 1 change"]
   - so: 3
     slug: nhan-ai-dong-vat
     slug_en: kindness-to-animals
@@ -99,6 +107,14 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     mo_ta_en: "Pets, insects and birds near home: watch without catching, understand what animals need."
     gioi_thieu: "Lòng trắc ẩn với con vật nhỏ quanh nhà là bước đầu của bảo vệ thiên nhiên."
     gioi_thieu_en: "Compassion for small animals near home is the first step in caring for nature."
+    cap:
+      - ten: "Bậc B – lớp 1–3 (đợt 2)"
+        ten_en: "Level B – grades 1–3 (batch 2)"
+        bai:
+          - [dv-01, "Đàn kiến đi đâu?", "Vẽ đường kiến đi từ thức ăn về tổ", "Where do the ants go?", "Draw the ants' path from food to nest"]
+          - [dv-02, "Con vật nhà mình cần gì mỗi ngày?", "Kể 5 nhu cầu của con vật nuôi, làm 1 việc chăm sóc trong tuần", "What does our animal need every day?", "Name a pet's 5 needs and do 1 care job for a week"]
+          - [dv-03, "Chim đến sân nhà mình lúc nào?", "Đếm chim bằng gạch ở 2 buổi và so sánh", "When do birds visit our yard?", "Tally birds at 2 times of day and compare"]
+          - [dv-04, "Dưới chậu cây có ai ở?", "Vẽ 2 con vật sống dưới chậu và nói vì sao chúng ở đó", "Who lives under the plant pot?", "Draw 2 animals under a pot and say why they live there"]
   - so: 4
     slug: loai-viet-nam
     slug_en: vietnam-species
