@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 8,
+ "so_bai": 12,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -80,6 +80,21 @@
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-01/"
   },
   {
+   "id": "nl-2/nl-05",
+   "khoa": "nl-2",
+   "cap": null,
+   "tieu_de": "Bớt nhựa dùng một lần ở bếp và khi đi chợ",
+   "mo_ta": "Đếm rác nhựa dùng một lần của nhà mình trong 1 ngày, chọn 2 món dùng nhiều nhất và thay bằng đồ có sẵn, phần lớn không tốn tiền.",
+   "muc_tieu": [
+    "Đếm được số món nhựa dùng một lần nhà mình bỏ đi trong 1 ngày và thay được 2 món trong 1 tuần"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-05/"
+  },
+  {
    "id": "nl-1/nl-02",
    "khoa": "nl-1",
    "cap": null,
@@ -93,6 +108,21 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-02/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-02/"
+  },
+  {
+   "id": "nl-2/nl-06",
+   "khoa": "nl-2",
+   "cap": null,
+   "tieu_de": "Chọn hộp, chai, dụng cụ đựng thức ăn",
+   "mo_ta": "Đọc mã nhựa số 1 đến 7, biết con số đó nói gì và không nói gì, và quy tắc hâm nóng thức ăn trong đồ nhựa.",
+   "muc_tieu": [
+    "Đọc được mã nhựa trên 5 món đồ trong bếp và tách riêng những món không dùng để hâm nóng"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-06/"
   },
   {
    "id": "nl-1/nl-03",
@@ -110,6 +140,21 @@
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-03/"
   },
   {
+   "id": "nl-2/nl-07",
+   "khoa": "nl-2",
+   "cap": null,
+   "tieu_de": "Phân loại rác ở nhà theo 3 nhóm",
+   "mo_ta": "Ba nhóm rác theo hướng dẫn kỹ thuật năm 2023, điều gì đổi từ 01/03/2027, và cách xếp 3 chỗ đựng trong một căn bếp nhỏ.",
+   "muc_tieu": [
+    "Chia đúng 10 món rác của nhà mình vào 3 nhóm và để riêng được rác nguy hại"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-07/"
+  },
+  {
    "id": "nl-1/nl-04",
    "khoa": "nl-1",
    "cap": null,
@@ -123,6 +168,21 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-04/"
+  },
+  {
+   "id": "nl-2/nl-08",
+   "khoa": "nl-2",
+   "cap": null,
+   "tieu_de": "Dầu mỡ, nước thải bếp và đường cống nhà mình",
+   "mo_ta": "Vì sao dầu mỡ đổ xuống bồn rửa làm tắc cống, và 4 thói quen nhỏ để dầu ăn thừa không đi xuống đường ống.",
+   "muc_tieu": [
+    "Xử lý dầu ăn thừa của 1 bữa chiên mà không đổ xuống cống"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-08/"
   }
  ]
 }
