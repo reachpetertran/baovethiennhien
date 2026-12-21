@@ -126,8 +126,16 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     bac_en: "C–D (grades 4–9)"
     mo_ta: "Mỗi loài một thẻ và một buổi 20 phút: sống ở đâu, ăn gì, vì sao cần giữ."
     mo_ta_en: "One card and one 20-minute session per species: where it lives, what it eats, why it matters."
-    gioi_thieu: "Danh sách loài đang được đối chiếu với nguồn khoa học trước khi viết. Hình đều tự vẽ."
-    gioi_thieu_en: "The species list is being checked against scientific sources before writing. All pictures are hand-drawn."
+    gioi_thieu: "Mỗi loài được đối chiếu mức đe dọa với nguồn của IUCN hoặc nhóm chuyên gia trước khi viết. Không ghi nơi cụ thể loài hiếm xuất hiện. Hình đều tự vẽ."
+    gioi_thieu_en: "Each species' threat level is checked against IUCN or specialist-group sources before writing. We never give exact places where rare species are seen. All pictures are hand-drawn."
+    cap:
+      - ten: "Bậc C – lớp 4–5 (đợt 1)"
+        ten_en: "Level C – grades 4–5 (batch 1)"
+        bai:
+          - [lo-01, "Sao la: vì sao khó thấy đến vậy?", "Chơi trò tìm vật giấu, làm thẻ loài sao la", "Saola: why so hard to find?", "Play a hide-and-seek game and make a saola card"]
+          - [lo-02, "Voọc Cát Bà: khi cả loài chỉ còn khoảng 80 con", "Chia 80 hạt đậu thành đàn, tính nơi sống ra sân bóng", "Cat Ba langur: a species of about 80", "Split 80 beans into groups, turn its range into football pitches"]
+          - [lo-03, "Sếu đầu đỏ: con chim bay to bằng người lớn", "Đo chiều dài, sải cánh sếu trên tường và sàn nhà", "Sarus crane: a bird as big as a grown-up", "Measure the crane's length and wingspan on the wall and floor"]
+          - [lo-04, "Rùa Trung Bộ: vì sao gần như không còn thấy?", "Xếp 6 thẻ câu chuyện, chọn 2 việc nhà mình làm", "Vietnamese pond turtle: why almost never seen?", "Order 6 story cards and choose 2 family actions"]
   - so: 5
     slug: he-sinh-thai
     slug_en: ecosystems

@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 28,
+ "so_bai": 32,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -63,6 +63,66 @@
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-04/"
+  },
+  {
+   "id": "lo-c/lo-01",
+   "khoa": "lo-c",
+   "cap": 1,
+   "tieu_de": "Sao la: vì sao một con vật nặng như người lớn lại khó thấy đến vậy?",
+   "mo_ta": "Chơi trò tìm vật giấu trong nhà để hiểu vì sao loài hiếm khó tìm, rồi làm thẻ loài sao la.",
+   "muc_tieu": [
+    "Điền đủ 5 ô của thẻ loài sao la và nói được 1 lý do sao la khó thấy, 1 mối đe dọa chính"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-01/"
+  },
+  {
+   "id": "lo-c/lo-02",
+   "khoa": "lo-c",
+   "cap": 1,
+   "tieu_de": "Voọc Cát Bà: khi cả loài chỉ còn khoảng 80 con",
+   "mo_ta": "Dùng 80 hạt đậu để thấy một loài nhỏ đến mức nào, tính diện tích nơi sống ra sân bóng, và làm thẻ loài voọc Cát Bà.",
+   "muc_tieu": [
+    "Chia 80 hạt đậu thành các đàn và nói được 1 lý do vì sao các đàn nhỏ, tách rời nhau thì khó giữ loài"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-02/"
+  },
+  {
+   "id": "lo-c/lo-03",
+   "khoa": "lo-c",
+   "cap": 1,
+   "tieu_de": "Sếu đầu đỏ: con chim bay to bằng cả người lớn",
+   "mo_ta": "Dán băng giấy dài bằng sếu đầu đỏ lên tường, căng dây bằng sải cánh, rồi vẽ cánh đồng ngập nước sếu cần để kiếm ăn.",
+   "muc_tieu": [
+    "So sánh được chiều dài, sải cánh sếu với chiều cao, sải tay của con bằng số đo; nói được 2 thứ sếu cần ở vùng đất ngập nước"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-03/"
+  },
+  {
+   "id": "lo-c/lo-04",
+   "khoa": "lo-c",
+   "cap": 1,
+   "tieu_de": "Rùa Trung Bộ: vì sao gần như không còn thấy ngoài tự nhiên?",
+   "mo_ta": "Xếp 6 tấm thẻ thành câu chuyện một con rùa bị bắt khỏi đầm, rồi chọn 3 việc nhà mình làm để không góp phần vào chuyện đó.",
+   "muc_tieu": [
+    "Xếp đúng thứ tự 6 thẻ câu chuyện và nêu được 2 việc nhà mình làm để không góp phần buôn bán rùa hoang dã"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-04/"
   },
   {
    "id": "nl-1/nl-01",
