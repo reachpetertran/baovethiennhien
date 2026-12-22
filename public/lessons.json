@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 60,
+ "so_bai": 68,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -200,6 +200,21 @@
    "url_en": "https://baovethiennhien.com/en/citizen-science/kc-01/"
   },
   {
+   "id": "kc-e/kc-05",
+   "khoa": "kc-e",
+   "cap": 2,
+   "tieu_de": "Từ thắc mắc đến câu hỏi nghiên cứu đo được",
+   "mo_ta": "Biến câu hỏi mơ hồ như 'khu nhà mình có bẩn không?' thành câu hỏi đo được, có so sánh, làm được trong 2 tuần, an toàn và không làm phiền ai.",
+   "muc_tieu": [
+    "Viết lại được 3 câu hỏi mơ hồ thành câu hỏi nghiên cứu đạt đủ 5 tiêu chí và chỉ rõ biến thay đổi, biến đo, biến giữ nguyên"
+   ],
+   "tuoi": "15-17",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-05/"
+  },
+  {
    "id": "kc-d/kc-02",
    "khoa": "kc-d",
    "cap": 1,
@@ -213,6 +228,21 @@
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-02/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/citizen-science/kc-02/"
+  },
+  {
+   "id": "kc-e/kc-06",
+   "khoa": "kc-e",
+   "cap": 2,
+   "tieu_de": "Khảo sát rác trên 100 m đường: đếm có quy trình",
+   "mo_ta": "Đếm và phân loại rác trên cùng một đoạn 100 m vỉa hè trong 3 ngày, theo quy trình cố định, ghi kết quả theo đơn vị 'mẩu trên 100 m', không chụp người, không nêu tên ai.",
+   "muc_tieu": [
+    "Thực hiện được 3 lần khảo sát theo cùng quy trình, tính được số mẩu rác trên 100 m theo nhóm và nêu được 2 giới hạn của dữ liệu"
+   ],
+   "tuoi": "15-17",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-06/"
   },
   {
    "id": "kc-d/kc-03",
@@ -230,6 +260,21 @@
    "url_en": "https://baovethiennhien.com/en/citizen-science/kc-03/"
   },
   {
+   "id": "kc-e/kc-07",
+   "khoa": "kc-e",
+   "cap": 2,
+   "tieu_de": "Biểu đồ trung thực: cùng số liệu, hai cách vẽ",
+   "mo_ta": "Vẽ cùng một bộ số liệu hai lần, một lần trục bắt đầu từ 0 và một lần cắt trục, đo xem cột cao gấp mấy lần, rồi lập 5 quy tắc cho biểu đồ trung thực.",
+   "muc_tieu": [
+    "Tính được mức phóng đại khi cắt trục và áp dụng đủ 5 quy tắc biểu đồ trung thực vào biểu đồ của mình"
+   ],
+   "tuoi": "15-17",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-07/"
+  },
+  {
    "id": "kc-d/kc-04",
    "khoa": "kc-d",
    "cap": 1,
@@ -243,6 +288,21 @@
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/citizen-science/kc-04/"
+  },
+  {
+   "id": "kc-e/kc-08",
+   "khoa": "kc-e",
+   "cap": 2,
+   "tieu_de": "Hành động rồi đo: việc mình làm có tác dụng không?",
+   "mo_ta": "Chọn một việc nhỏ (nhãn mới cho thùng rác, biển nhắc tắt đèn), đo trước 1 tuần và sau 1 tuần, so với một chỗ không thay đổi, rồi viết kết luận thận trọng.",
+   "muc_tieu": [
+    "Thiết kế được phép thử trước–sau có nhóm so sánh, đo đủ 2 tuần và viết được kết luận nêu cả mức thay đổi lẫn 2 lời giải thích khác"
+   ],
+   "tuoi": "15-17",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-08/"
   },
   {
    "id": "lo-c/lo-01",
@@ -260,6 +320,21 @@
    "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-01/"
   },
   {
+   "id": "lo-d/lo-05",
+   "khoa": "lo-d",
+   "cap": 2,
+   "tieu_de": "Chà vá chân nâu: vì sao một loài lên mức Cực kỳ nguy cấp?",
+   "mo_ta": "Đọc bậc thang mức đe dọa của IUCN, xem chà vá chân nâu chuyển từ Nguy cấp lên Cực kỳ nguy cấp, rồi chấm điểm 3 mối đe dọa để chọn việc nên làm trước.",
+   "muc_tieu": [
+    "Xếp đúng 7 bậc mức đe dọa của IUCN và chấm điểm được 3 mối đe dọa theo phạm vi và mức nặng để chọn 1 việc ưu tiên"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-05/"
+  },
+  {
    "id": "lo-c/lo-02",
    "khoa": "lo-c",
    "cap": 1,
@@ -273,6 +348,21 @@
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-02/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-02/"
+  },
+  {
+   "id": "lo-d/lo-06",
+   "khoa": "lo-d",
+   "cap": 2,
+   "tieu_de": "Rùa biển xanh: tin vui khi bảo tồn có kết quả",
+   "mo_ta": "Năm 2025, IUCN chuyển rùa biển xanh từ Nguy cấp xuống Ít quan ngại nhờ nhiều thập kỷ bảo tồn. Con xếp 4 việc đã làm theo ai làm, rồi chọn việc nhà mình góp được.",
+   "muc_tieu": [
+    "Nêu được 4 việc bảo tồn được ghi nhận, xếp đúng theo ai làm, và giải thích được vì sao Ít quan ngại toàn cầu chưa có nghĩa là an toàn ở mọi nơi"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-06/"
   },
   {
    "id": "lo-c/lo-03",
@@ -290,6 +380,21 @@
    "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-03/"
   },
   {
+   "id": "lo-d/lo-07",
+   "khoa": "lo-d",
+   "cap": 2,
+   "tieu_de": "Bò biển: con thú ăn cỏ dưới biển cần gì để sống?",
+   "mo_ta": "Bò biển chỉ ăn cỏ biển. Con vẽ chuỗi phụ thuộc, đọc số liệu IUCN về hai quần thể nguy cấp, và tìm xem mỗi mối đe dọa đánh vào con vật hay vào thức ăn của nó.",
+   "muc_tieu": [
+    "Vẽ được chuỗi phụ thuộc bò biển – cỏ biển, chia đúng 5 mối đe dọa thành đánh vào con vật hay vào thức ăn, và đọc đúng số liệu 2 quần thể"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-07/"
+  },
+  {
    "id": "lo-c/lo-04",
    "khoa": "lo-c",
    "cap": 1,
@@ -303,6 +408,21 @@
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-04/"
+  },
+  {
+   "id": "lo-d/lo-08",
+   "khoa": "lo-d",
+   "cap": 2,
+   "tieu_de": "Pơ mu: cây có thể sống hơn 1.000 năm",
+   "mo_ta": "Kéo một sợi dây 10 m làm dòng thời gian 1.000 năm, đánh dấu tuổi của mình, của ông bà, để thấy vì sao cây gỗ quý mọc chậm khó thay bằng rừng trồng.",
+   "muc_tieu": [
+    "Dựng được dòng thời gian 1.000 năm có tỉ lệ đúng, đánh dấu được 3 mốc, và giải thích được vì sao cây mọc chậm thì gỗ rừng trồng khó thay sớm"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-08/"
   },
   {
    "id": "nl-1/nl-01",

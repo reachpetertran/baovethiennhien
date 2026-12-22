@@ -150,6 +150,13 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [lo-02, "Voọc Cát Bà: khi cả loài chỉ còn khoảng 80 con", "Chia 80 hạt đậu thành đàn, tính nơi sống ra sân bóng", "Cat Ba langur: a species of about 80", "Split 80 beans into groups, turn its range into football pitches"]
           - [lo-03, "Sếu đầu đỏ: con chim bay to bằng người lớn", "Đo chiều dài, sải cánh sếu trên tường và sàn nhà", "Sarus crane: a bird as big as a grown-up", "Measure the crane's length and wingspan on the wall and floor"]
           - [lo-04, "Rùa Trung Bộ: vì sao gần như không còn thấy?", "Xếp 6 thẻ câu chuyện, chọn 2 việc nhà mình làm", "Vietnamese pond turtle: why almost never seen?", "Order 6 story cards and choose 2 family actions"]
+      - ten: "Bậc D – lớp 6–9 (đợt 3)"
+        ten_en: "Level D – grades 6–9 (batch 3)"
+        bai:
+          - [lo-05, "Chà vá chân nâu: vì sao lên mức Cực kỳ nguy cấp?", "Xếp 7 bậc IUCN, chấm điểm 3 mối đe dọa", "Red-shanked douc: why Critically Endangered?", "Order the 7 IUCN categories and score 3 threats"]
+          - [lo-06, "Rùa biển xanh: tin vui khi bảo tồn có kết quả", "Từ Nguy cấp xuống Ít quan ngại: 4 việc đã làm, ai làm", "Green sea turtle: good news when conservation works", "From Endangered to Least Concern: 4 actions and who did them"]
+          - [lo-07, "Bò biển cần gì để sống?", "Chuỗi bò biển – cỏ biển, chia mối đe dọa vào con vật hay thức ăn", "Dugong: what does it need to live?", "The dugong–seagrass chain; threats to the animal or its food"]
+          - [lo-08, "Pơ mu: cây có thể sống hơn 1.000 năm", "Dòng thời gian 1.000 năm bằng sợi dây 10 m", "Fujian cypress: a tree that can live over 1,000 years", "A 1,000-year timeline on a 10 m string"]
   - so: 5
     slug: he-sinh-thai
     slug_en: ecosystems
@@ -227,3 +234,10 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [kc-02, "Hai người đếm cùng lúc có ra cùng một số không?", "Tính trung bình, độ chênh và nêu 2 nguyên nhân sai lệch", "Do two counters get the same number?", "Work out the mean and difference and name 2 causes of error"]
           - [kc-03, "Ứng dụng nhận dạng loài: dùng đúng, giữ riêng tư", "Kiểm 3 kết quả bằng 2 đặc điểm, nêu 2 quy tắc riêng tư", "Species-ID apps: use well, keep privacy", "Check 3 IDs against 2 features and name 2 privacy rules"]
           - [kc-04, "Lịch của một cái cây", "Ghi 4 dấu hiệu vật hậu thang 0–3 mỗi tuần", "A tree's calendar", "Record 4 phenology signs on a 0–3 scale every week"]
+      - ten: "Bậc E – lớp 10–12 (đợt 3)"
+        ten_en: "Level E – grades 10–12 (batch 3)"
+        bai:
+          - [kc-05, "Từ thắc mắc đến câu hỏi nghiên cứu đo được", "Viết lại 3 câu hỏi đạt 5 tiêu chí, chỉ rõ 3 biến", "From curiosity to a measurable question", "Rewrite 3 questions to meet 5 criteria and name 3 variables"]
+          - [kc-06, "Khảo sát rác trên 100 m đường", "Đếm 3 lần cùng quy trình, tính mẩu/100 m, nêu 2 giới hạn", "A litter survey on 100 m of pavement", "Count 3 times by protocol, items per 100 m, 2 limits"]
+          - [kc-07, "Biểu đồ trung thực", "Tính mức phóng đại khi cắt trục, áp dụng 5 quy tắc", "Honest charts", "Calculate cut-axis exaggeration and apply 5 rules"]
+          - [kc-08, "Hành động rồi đo", "Phép thử trước – sau có chỗ so sánh, kết luận thận trọng", "Act, then measure", "A before–after test with a comparison and a careful conclusion"]
