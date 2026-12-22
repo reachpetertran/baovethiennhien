@@ -1,5 +1,6 @@
 # Ghép bài cho con với bài bố mẹ đọc trước (nl-). Soạn 22/12/2026 theo yêu cầu của Peter: dò hai bên dễ hơn.
 # Mỗi bài cho con trỏ tới 1 bài nl cùng chủ đề. Build tự tạo chiều ngược lại ("Làm cùng con") và trang Ghép bài.
+# Bài bậc B (lớp 1–3) cũng là 24 chặng thiên nhiên x.5 trong app tre.daynentang.com (repo hocsauonha, lộ trình v1.18): đổi ghép ở đây thì chép lại public/lessons.json sang hocsauonha.
 dn-01: nl-02
 dn-02: nl-02
 dn-03: nl-14
