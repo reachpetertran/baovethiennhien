@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 36,
+ "so_bai": 40,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -63,6 +63,66 @@
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-04/"
+  },
+  {
+   "id": "st-c/st-01",
+   "khoa": "st-c",
+   "cap": 1,
+   "tieu_de": "Ai ăn ai trong vườn nhà mình?",
+   "mo_ta": "Quan sát 15 phút ở vườn, ban công hoặc công viên, rồi nối những gì thấy thành 2 chuỗi thức ăn có mũi tên đúng chiều.",
+   "muc_tieu": [
+    "Vẽ được 2 chuỗi thức ăn, mỗi chuỗi ít nhất 3 mắt xích, mũi tên chỉ đúng chiều 'bị ăn → ăn'"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-01/"
+  },
+  {
+   "id": "st-c/st-02",
+   "khoa": "st-c",
+   "cap": 1,
+   "tieu_de": "Vì sao chuỗi thức ăn nào cũng bắt đầu từ cây xanh?",
+   "mo_ta": "Xếp 12 thẻ thành 4 chuỗi thức ăn, rồi rút thẻ cây xanh ra để xem chuyện gì xảy ra với cả chuỗi.",
+   "muc_tieu": [
+    "Xếp được 4 chuỗi thức ăn bắt đầu bằng thực vật và giải thích được vì sao mất thực vật thì cả chuỗi bị ảnh hưởng"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-02/"
+  },
+  {
+   "id": "st-c/st-03",
+   "khoa": "st-c",
+   "cap": 1,
+   "tieu_de": "Ốc bươu vàng: loài từ xa đến thay đổi ruộng lúa thế nào?",
+   "mo_ta": "Phân biệt loài bản địa và loài ngoại lai qua câu chuyện ốc bươu vàng, rồi chơi trò chuỗi thức ăn có một con 'khách lạ' chen vào.",
+   "muc_tieu": [
+    "Nói được loài ngoại lai xâm hại là gì bằng lời của con, kèm ví dụ ốc bươu vàng, và nêu 1 việc nhà mình làm để không phát tán loài lạ"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-03/"
+  },
+  {
+   "id": "st-c/st-04",
+   "khoa": "st-c",
+   "cap": 1,
+   "tieu_de": "Lá rụng đi đâu? Thí nghiệm 2 tuần với 2 chậu đất",
+   "mo_ta": "Vùi lá vào 2 chậu đất, một chậu ẩm, một chậu khô, theo dõi 2 tuần để thấy lá mục nhanh hơn ở đâu và ai làm việc đó.",
+   "muc_tieu": [
+    "So sánh được lá trong chậu ẩm và chậu khô sau 2 tuần, ghi bằng hình vẽ, và nói được 2 nhóm sinh vật làm lá mục"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-04/"
   },
   {
    "id": "lo-c/lo-01",

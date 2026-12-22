@@ -149,6 +149,14 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     mo_ta_en: "Food chains, native and introduced species, a garden as a system."
     gioi_thieu: "Từ một chậu cây đến một khu rừng: các loài phụ thuộc nhau thế nào."
     gioi_thieu_en: "From a plant pot to a forest: how species depend on each other."
+    cap:
+      - ten: "Bậc C – lớp 4–5 (đợt 1)"
+        ten_en: "Level C – grades 4–5 (batch 1)"
+        bai:
+          - [st-01, "Ai ăn ai trong vườn nhà mình?", "Quan sát rồi vẽ 2 chuỗi thức ăn, mũi tên đúng chiều", "Who eats whom in our garden?", "Observe, then draw 2 food chains with arrows the right way"]
+          - [st-02, "Vì sao chuỗi thức ăn nào cũng bắt đầu từ cây xanh?", "Xếp 4 chuỗi bằng thẻ, rút thẻ cây xanh ra xem", "Why does every food chain start with a plant?", "Lay out 4 card chains and take the plant away"]
+          - [st-03, "Ốc bươu vàng: loài từ xa đến thay đổi ruộng lúa thế nào?", "Phân biệt loài bản địa, ngoại lai; tự định nghĩa loài ngoại lai xâm hại", "Golden apple snail: a newcomer in rice fields", "Tell native from introduced and define an invasive species"]
+          - [st-04, "Lá rụng đi đâu?", "Thí nghiệm 2 tuần với chậu đất ẩm và khô", "Where do fallen leaves go?", "A 2-week test with a damp and a dry pot"]
   - so: 6
     slug: nha-minh-nhe-tay
     slug_en: gentle-home
