@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 40,
+ "so_bai": 44,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -123,6 +123,66 @@
    "url": "https://baovethiennhien.com/he-sinh-thai/st-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-04/"
+  },
+  {
+   "id": "kc-d/kc-01",
+   "khoa": "kc-d",
+   "cap": 1,
+   "tieu_de": "Đếm chim theo quy trình: vì sao nhà khoa học cần 'cùng giờ, cùng chỗ, cùng cách'?",
+   "mo_ta": "Tự thiết kế phiếu đếm chim 10 phút, đếm 3 buổi theo cùng một quy trình, và giải thích vì sao quy trình làm dữ liệu so sánh được.",
+   "muc_tieu": [
+    "Thiết kế được phiếu đếm có đủ 5 trường (ngày, giờ bắt đầu, thời lượng, chỗ đứng, thời tiết) và nêu được 2 lý do phải giữ quy trình giống nhau"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-01/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-01/"
+  },
+  {
+   "id": "kc-d/kc-02",
+   "khoa": "kc-d",
+   "cap": 1,
+   "tieu_de": "Hai người đếm cùng lúc có ra cùng một số không?",
+   "mo_ta": "Hai người cùng đếm chim 10 phút ở cùng chỗ, so hai con số, tính trung bình 3 ngày, và bàn vì sao dữ liệu luôn có sai lệch.",
+   "muc_tieu": [
+    "Tính được trung bình 3 lần đếm và độ chênh giữa 2 người đếm, rồi nêu được 2 nguyên nhân gây chênh lệch"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-02/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-02/"
+  },
+  {
+   "id": "kc-d/kc-03",
+   "khoa": "kc-d",
+   "cap": 1,
+   "tieu_de": "Ứng dụng nhận dạng loài: dùng thế nào cho đúng và giữ riêng tư?",
+   "mo_ta": "Dùng ứng dụng Seek trên điện thoại của bố mẹ để nhận dạng 3 cây quanh nhà, kiểm lại từng kết quả bằng 2 đặc điểm, và cài đặt để không chia sẻ vị trí.",
+   "muc_tieu": [
+    "Kiểm lại 3 kết quả nhận dạng bằng 2 đặc điểm mỗi cây, ghi mức tin cậy, và nêu được 2 quy tắc riêng tư khi dùng ứng dụng"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-03/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-03/"
+  },
+  {
+   "id": "kc-d/kc-04",
+   "khoa": "kc-d",
+   "cap": 1,
+   "tieu_de": "Lịch của một cái cây: ghi vật hậu mỗi tuần",
+   "mo_ta": "Chọn 1 cây gần nhà, mỗi tuần ghi 4 dấu hiệu (lá non, hoa, quả, lá rụng) trong ít nhất 8 tuần, rồi vẽ biểu đồ và tìm 1 quy luật.",
+   "muc_tieu": [
+    "Ghi đủ 4 dấu hiệu vật hậu theo thang 0–3 cho 1 cây trong ít nhất 4 tuần và mô tả được 1 thay đổi theo thời gian"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-04/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-04/"
   },
   {
    "id": "lo-c/lo-01",

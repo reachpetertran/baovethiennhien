@@ -191,3 +191,11 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     mo_ta_en: "Record data, count birds, compare seasons; hide locations when using apps."
     gioi_thieu: "Trẻ dưới 13 tuổi dùng sổ giấy. Từ lớp 6 có thể dùng ứng dụng nhận dạng loài không chia sẻ dữ liệu mặc định, có bố mẹ đi cùng."
     gioi_thieu_en: "Children under 13 use a paper notebook. From grade 6 they may use a species app that shares no data by default, with a parent."
+    cap:
+      - ten: "Bậc D – lớp 6–9 (đợt 1)"
+        ten_en: "Level D – grades 6–9 (batch 1)"
+        bai:
+          - [kc-01, "Đếm chim theo quy trình", "Thiết kế phiếu đếm 5 trường, đếm 3 buổi cùng giờ cùng chỗ", "Counting birds by protocol", "Design a 5-field count sheet and count 3 times at the same time and place"]
+          - [kc-02, "Hai người đếm cùng lúc có ra cùng một số không?", "Tính trung bình, độ chênh và nêu 2 nguyên nhân sai lệch", "Do two counters get the same number?", "Work out the mean and difference and name 2 causes of error"]
+          - [kc-03, "Ứng dụng nhận dạng loài: dùng đúng, giữ riêng tư", "Kiểm 3 kết quả bằng 2 đặc điểm, nêu 2 quy tắc riêng tư", "Species-ID apps: use well, keep privacy", "Check 3 IDs against 2 features and name 2 privacy rules"]
+          - [kc-04, "Lịch của một cái cây", "Ghi 4 dấu hiệu vật hậu thang 0–3 mỗi tuần", "A tree's calendar", "Record 4 phenology signs on a 0–3 scale every week"]
