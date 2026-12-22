@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 72,
+ "so_bai": 84,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -18,6 +18,26 @@
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-01/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-01/",
+   "bo_me": {
+    "id": "nl-1/nl-02",
+    "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-02/"
+   }
+  },
+  {
+   "id": "dn-b/dn-05",
+   "khoa": "dn-b",
+   "cap": 1,
+   "tieu_de": "Nước trong nhà mình từ đâu đến?",
+   "mo_ta": "Đi một vòng nhà tìm mọi chỗ có nước chảy ra, lần ngược về bồn, đồng hồ nước, rồi vẽ đường nước đi.",
+   "muc_tieu": [
+    "Vẽ được đường nước từ ngoài vào nhà qua ít nhất 3 chỗ và kể được 3 chỗ dùng nước"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-05/",
    "bo_me": {
     "id": "nl-1/nl-02",
     "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
@@ -45,6 +65,26 @@
    }
   },
   {
+   "id": "dn-b/dn-06",
+   "khoa": "dn-b",
+   "cap": 1,
+   "tieu_de": "Gió thổi từ đâu? Làm cờ gió bằng dải ruy băng",
+   "mo_ta": "Buộc dải ruy băng vào que làm cờ gió, xem gió thổi về phía nào và mạnh hay nhẹ ở 3 chỗ quanh nhà.",
+   "muc_tieu": [
+    "Đọc được cờ gió để nói gió mạnh, nhẹ hay lặng ở 3 chỗ và chỉ được phía gió thổi tới"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-06/",
+   "bo_me": {
+    "id": "nl-4/nl-18",
+    "tieu_de": "Làm mát nhà mà không cần thêm máy lạnh",
+    "url": "https://baovethiennhien.com/nha-minh/nl-18/"
+   }
+  },
+  {
    "id": "dn-c/dn-03",
    "khoa": "dn-c",
    "cap": 1,
@@ -65,6 +105,26 @@
    }
   },
   {
+   "id": "dn-b/dn-07",
+   "khoa": "dn-b",
+   "cap": 1,
+   "tieu_de": "Đá quanh nhà: xếp theo màu, cỡ, độ nhám",
+   "mo_ta": "Nhặt 8 viên đá, sỏi nhỏ quanh nhà, rửa sạch, xếp theo 3 cách khác nhau và tìm viên đá 'lạ' nhất.",
+   "muc_tieu": [
+    "Xếp được 8 viên đá theo 3 cách (màu, cỡ, độ nhám) và nói được mình dùng cách nào"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-07/",
+   "bo_me": {
+    "id": "nl-4/nl-15",
+    "tieu_de": "Đi chơi để lại cảnh quan sạch",
+    "url": "https://baovethiennhien.com/nha-minh/nl-15/"
+   }
+  },
+  {
    "id": "dn-c/dn-04",
    "khoa": "dn-c",
    "cap": 1,
@@ -82,6 +142,26 @@
     "id": "nl-3/nl-17",
     "tieu_de": "Nắng nóng: bảo vệ trẻ nhỏ và người già trong nhà",
     "url": "https://baovethiennhien.com/nha-minh/nl-17/"
+   }
+  },
+  {
+   "id": "dn-b/dn-08",
+   "khoa": "dn-b",
+   "cap": 1,
+   "tieu_de": "Chỗ nào mát hơn? Sờ mặt đất trong nắng và dưới bóng cây",
+   "mo_ta": "Buổi sáng, dùng mu bàn tay chạm nhanh vào 4 mặt (gạch, xi măng, cỏ, đất) trong nắng và dưới bóng râm, rồi xếp từ mát đến ấm.",
+   "muc_tieu": [
+    "Xếp được 4 mặt từ mát đến ấm ở chỗ nắng và chỗ râm và nói được bóng cây làm gì"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-08/",
+   "bo_me": {
+    "id": "nl-4/nl-20",
+    "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-20/"
    }
   },
   {
@@ -125,6 +205,26 @@
    }
   },
   {
+   "id": "st-b/st-09",
+   "khoa": "st-b",
+   "cap": 1,
+   "tieu_de": "Ai sống trên một cái cây?",
+   "mo_ta": "Chọn một cái cây quen, tìm ở 3 tầng (gốc, thân, tán lá) xem có những ai sống hoặc ghé thăm, chỉ nhìn, không chạm.",
+   "muc_tieu": [
+    "Tìm và vẽ được ít nhất 4 sinh vật ở 3 tầng của một cái cây và nói được cây cho chúng cái gì"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-09/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-09/",
+   "bo_me": {
+    "id": "nl-4/nl-20",
+    "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-20/"
+   }
+  },
+  {
    "id": "st-c/st-02",
    "khoa": "st-c",
    "cap": 1,
@@ -162,6 +262,26 @@
     "id": "nl-1/nl-01",
     "tieu_de": "Thiên nhiên là hạ tầng sức khỏe của nhà mình",
     "url": "https://baovethiennhien.com/nha-minh/nl-01/"
+   }
+  },
+  {
+   "id": "st-b/st-10",
+   "khoa": "st-b",
+   "cap": 1,
+   "tieu_de": "Lá bị gặm: ai đã ăn?",
+   "mo_ta": "Tìm 5 chiếc lá có dấu bị ăn quanh nhà, xem hình dạng vết gặm và đoán con gì đã ăn, rồi tìm thử con đó ở gần.",
+   "muc_tieu": [
+    "Tìm được 5 lá có vết ăn, chia được thành ít nhất 2 kiểu vết và đoán được con ăn có lý do"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-10/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-10/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
    }
   },
   {
@@ -205,6 +325,26 @@
    }
   },
   {
+   "id": "st-b/st-11",
+   "khoa": "st-b",
+   "cap": 1,
+   "tieu_de": "Ong, bướm và hoa: ai giúp ai?",
+   "mo_ta": "Ngồi cách khóm hoa một sải tay, xem ong bướm làm gì ở hoa, rồi dùng bông tăm và phấn màu để thấy phấn hoa được mang đi thế nào.",
+   "muc_tieu": [
+    "Kể được con vật nhận gì từ hoa và hoa nhận gì từ con vật, dựa trên việc tự quan sát và trò chơi phấn màu"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-11/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-11/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
+  },
+  {
    "id": "st-c/st-04",
    "khoa": "st-c",
    "cap": 1,
@@ -238,6 +378,26 @@
    "url": "https://baovethiennhien.com/he-sinh-thai/st-08/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-08/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
+  },
+  {
+   "id": "st-b/st-12",
+   "khoa": "st-b",
+   "cap": 1,
+   "tieu_de": "Giun đất sau mưa: giun làm gì cho đất?",
+   "mo_ta": "Sau cơn mưa, tìm giun đất trên mặt đất, chỉ nhìn cách giun bò, tìm đống đất nhỏ giun đùn lên, rồi giúp giun trở lại chỗ đất ẩm bằng lá.",
+   "muc_tieu": [
+    "Tả được cách giun bò, tìm được ít nhất 1 dấu vết giun trong đất và nói được 1 việc giun làm cho đất"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-12/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-12/",
    "bo_me": {
     "id": "nl-4/nl-14",
     "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
@@ -445,6 +605,26 @@
    }
   },
   {
+   "id": "lo-b/lo-09",
+   "khoa": "lo-b",
+   "cap": 1,
+   "tieu_de": "Voi châu Á: một ngày ăn bao lâu?",
+   "mo_ta": "Tô vòng tròn 24 giờ để so thời gian ăn của con và của voi châu Á, rồi nói vì sao voi cần những khu rừng rất rộng.",
+   "muc_tieu": [
+    "Tô đúng vòng 24 giờ cho con và cho voi, nói được 1 lý do voi cần rừng rộng"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-09/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-09/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
+  },
+  {
    "id": "lo-c/lo-02",
    "khoa": "lo-c",
    "cap": 1,
@@ -482,6 +662,26 @@
     "id": "nl-4/nl-15",
     "tieu_de": "Đi chơi để lại cảnh quan sạch",
     "url": "https://baovethiennhien.com/nha-minh/nl-15/"
+   }
+  },
+  {
+   "id": "lo-b/lo-10",
+   "khoa": "lo-b",
+   "cap": 1,
+   "tieu_de": "Vượn má vàng: ai hát lúc mặt trời mọc?",
+   "mo_ta": "Nghe chuyện vượn má vàng hát đôi mỗi sáng, chơi trò hát đối đáp, tô 3 màu lông theo tuổi, và nói vì sao không nuôi vượn làm thú cưng.",
+   "muc_tieu": [
+    "Tô đúng màu lông vượn con, vượn đực, vượn cái và nói được 1 lý do không nuôi vượn"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-10/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-10/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
    }
   },
   {
@@ -525,6 +725,26 @@
    }
   },
   {
+   "id": "lo-b/lo-11",
+   "khoa": "lo-b",
+   "cap": 1,
+   "tieu_de": "Tê tê: áo giáp vảy và cuộn tròn",
+   "mo_ta": "Làm mô hình vảy tê tê bằng giấy xếp chồng như ngói, thử cuộn tròn bảo vệ bụng, và nói vì sao tê tê cần được để yên trong rừng.",
+   "muc_tieu": [
+    "Làm được mô hình vảy xếp chồng, chỉ được chỗ tê tê cần bảo vệ và nói được 1 việc tê tê làm cho rừng"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-11/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-11/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
+  },
+  {
    "id": "lo-c/lo-04",
    "khoa": "lo-c",
    "cap": 1,
@@ -562,6 +782,26 @@
     "id": "nl-4/nl-20",
     "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
     "url": "https://baovethiennhien.com/nha-minh/nl-20/"
+   }
+  },
+  {
+   "id": "lo-b/lo-12",
+   "khoa": "lo-b",
+   "cap": 1,
+   "tieu_de": "Bò tót: con bò hoang to nhất cao đến đâu?",
+   "mo_ta": "Đánh dấu chiều cao vai của bò tót trên tường, so với chiều cao của con, tính xem bò tót nặng bằng mấy bạn, và nói vì sao bò nhà không nên vào rừng của bò tót.",
+   "muc_tieu": [
+    "Đánh dấu được 1,5 m và 2,2 m trên tường, so với chiều cao của mình và nói được 1 mối đe dọa với bò tót"
+   ],
+   "tuoi": "6-8",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/loai-viet-nam/lo-12/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-12/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
    }
   },
   {
@@ -706,6 +946,11 @@
      "id": "nh-c/nh-06",
      "tieu_de": "Vòi rỉ từng giọt: một ngày mất bao nhiêu nước?",
      "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-06/"
+    },
+    {
+     "id": "dn-b/dn-05",
+     "tieu_de": "Nước trong nhà mình từ đâu đến?",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-05/"
     }
    ]
   },
@@ -838,6 +1083,31 @@
      "id": "kc-d/kc-04",
      "tieu_de": "Lịch của một cái cây: ghi vật hậu mỗi tuần",
      "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-04/"
+    },
+    {
+     "id": "st-b/st-10",
+     "tieu_de": "Lá bị gặm: ai đã ăn?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-10/"
+    },
+    {
+     "id": "st-b/st-11",
+     "tieu_de": "Ong, bướm và hoa: ai giúp ai?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-11/"
+    },
+    {
+     "id": "st-b/st-12",
+     "tieu_de": "Giun đất sau mưa: giun làm gì cho đất?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-12/"
+    },
+    {
+     "id": "lo-b/lo-09",
+     "tieu_de": "Voi châu Á: một ngày ăn bao lâu?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-09/"
+    },
+    {
+     "id": "lo-b/lo-12",
+     "tieu_de": "Bò tót: con bò hoang to nhất cao đến đâu?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-12/"
     }
    ]
   },
@@ -937,6 +1207,11 @@
      "id": "lo-d/lo-07",
      "tieu_de": "Bò biển: con thú ăn cỏ dưới biển cần gì để sống?",
      "url": "https://baovethiennhien.com/loai-viet-nam/lo-07/"
+    },
+    {
+     "id": "dn-b/dn-07",
+     "tieu_de": "Đá quanh nhà: xếp theo màu, cỡ, độ nhám",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-07/"
     }
    ]
   },
@@ -1051,6 +1326,16 @@
      "id": "kc-e/kc-08",
      "tieu_de": "Hành động rồi đo: việc mình làm có tác dụng không?",
      "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-08/"
+    },
+    {
+     "id": "lo-b/lo-10",
+     "tieu_de": "Vượn má vàng: ai hát lúc mặt trời mọc?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-10/"
+    },
+    {
+     "id": "lo-b/lo-11",
+     "tieu_de": "Tê tê: áo giáp vảy và cuộn tròn",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-11/"
     }
    ]
   },
@@ -1095,6 +1380,11 @@
      "id": "tn-c/tn-06",
      "tieu_de": "Bóng cây dài, ngắn thế nào trong một ngày?",
      "url": "https://baovethiennhien.com/so-thien-nhien/tn-06/"
+    },
+    {
+     "id": "dn-b/dn-06",
+     "tieu_de": "Gió thổi từ đâu? Làm cờ gió bằng dải ruy băng",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-06/"
     }
    ]
   },
@@ -1149,6 +1439,16 @@
      "id": "lo-d/lo-08",
      "tieu_de": "Pơ mu: cây có thể sống hơn 1.000 năm",
      "url": "https://baovethiennhien.com/loai-viet-nam/lo-08/"
+    },
+    {
+     "id": "dn-b/dn-08",
+     "tieu_de": "Chỗ nào mát hơn? Sờ mặt đất trong nắng và dưới bóng cây",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-08/"
+    },
+    {
+     "id": "st-b/st-09",
+     "tieu_de": "Ai sống trên một cái cây?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-09/"
     }
    ]
   },

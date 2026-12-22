@@ -63,13 +63,20 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     lop: m-1
     ten: "Đất, nước, trời"
     ten_en: "Earth, water, sky"
-    bac: "C–E (lớp 4–12)"
-    bac_en: "C–E (grades 4–12)"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
     mo_ta: "Mưa, sông, đất, gió và mùa, học bằng đo đạc và quan sát ở nhà."
     mo_ta_en: "Rain, rivers, soil, wind and seasons, learned by measuring and observing at home."
     gioi_thieu: "Địa lý tự nhiên bắt đầu từ cái chai hứng mưa trên ban công. Con đo, ghi, so sánh, rồi mới nối với bản đồ và mùa của Việt Nam."
     gioi_thieu_en: "Physical geography starts with a bottle catching rain on the balcony. Your child measures, records and compares, then links it to Vietnam's map and seasons."
     cap:
+      - ten: "Bậc B – lớp 1–3 (đợt 4)"
+        ten_en: "Level B – grades 1–3 (batch 4)"
+        bai:
+          - [dn-05, "Nước trong nhà mình từ đâu đến?", "Vẽ đường nước từ ngoài vào nhà qua 3 chỗ", "Where does the water in our home come from?", "Draw the water's path into the home through 3 points"]
+          - [dn-06, "Gió thổi từ đâu? Làm cờ gió bằng dải ruy băng", "Đọc cờ gió ở 3 chỗ, chỉ phía gió tới", "Where is the wind coming from? A ribbon wind flag", "Read a wind flag in 3 places and point to where the wind comes from"]
+          - [dn-07, "Đá quanh nhà: xếp theo màu, cỡ, độ nhám", "Xếp 8 viên đá theo 3 cách và nói tên cách xếp", "Stones around the home: sort by colour, size and roughness", "Sort 8 stones 3 ways and name the rule"]
+          - [dn-08, "Chỗ nào mát hơn? Sờ mặt đất trong nắng và dưới bóng cây", "Xếp 4 mặt từ mát đến ấm ở chỗ nắng và chỗ râm", "Where is it cooler? Touching the ground in sun and in shade", "Order 4 surfaces cool to warm in sun and shade"]
       - ten: "Bậc C – lớp 4–5 (đợt 1)"
         ten_en: "Level C – grades 4–5 (batch 1)"
         bai:
@@ -140,13 +147,20 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     lop: m-4
     ten: "Loài đặc trưng Việt Nam"
     ten_en: "Species of Vietnam"
-    bac: "C–D (lớp 4–9)"
-    bac_en: "C–D (grades 4–9)"
+    bac: "B–D (lớp 1–9)"
+    bac_en: "B–D (grades 1–9)"
     mo_ta: "Mỗi loài một thẻ và một buổi 20 phút: sống ở đâu, ăn gì, vì sao cần giữ."
     mo_ta_en: "One card and one 20-minute session per species: where it lives, what it eats, why it matters."
     gioi_thieu: "Mỗi loài được đối chiếu mức đe dọa với nguồn của IUCN hoặc nhóm chuyên gia trước khi viết. Không ghi nơi cụ thể loài hiếm xuất hiện. Hình đều tự vẽ."
     gioi_thieu_en: "Each species' threat level is checked against IUCN or specialist-group sources before writing. We never give exact places where rare species are seen. All pictures are hand-drawn."
     cap:
+      - ten: "Bậc B – lớp 1–3 (đợt 4)"
+        ten_en: "Level B – grades 1–3 (batch 4)"
+        bai:
+          - [lo-09, "Voi châu Á: một ngày ăn bao lâu?", "Tô vòng 24 giờ của con và của voi, nói vì sao voi cần rừng rộng", "Asian elephant: how long does it eat each day?", "Colour 24-hour circles and say why elephants need big forests"]
+          - [lo-10, "Vượn má vàng: ai hát lúc mặt trời mọc?", "Tô 3 màu lông vượn theo tuổi, nói vì sao không nuôi vượn", "Yellow-cheeked gibbons: who sings at sunrise?", "Colour 3 coat colours by age and say why gibbons aren't pets"]
+          - [lo-11, "Tê tê: áo giáp vảy và cuộn tròn", "Làm mô hình vảy xếp chồng, nói 1 việc tê tê làm cho rừng", "Pangolins: scaly armour and rolling up", "Make overlapping scales and say 1 thing pangolins do for the forest"]
+          - [lo-12, "Bò tót: con bò hoang to nhất cao đến đâu?", "Đánh dấu 1,5 m và 2,2 m trên tường, nói 1 mối đe dọa", "Gaur: how tall is the biggest wild cattle?", "Mark 1.5 m and 2.2 m on a wall and name 1 threat"]
       - ten: "Bậc C – lớp 4–5 (đợt 1)"
         ten_en: "Level C – grades 4–5 (batch 1)"
         bai:
@@ -168,13 +182,20 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
     lop: m-5
     ten: "Sống cùng nhau – hệ sinh thái"
     ten_en: "Living together – ecosystems"
-    bac: "C–E (lớp 4–12)"
-    bac_en: "C–E (grades 4–12)"
+    bac: "B–E (lớp 1–12)"
+    bac_en: "B–E (grades 1–12)"
     mo_ta: "Chuỗi thức ăn, loài bản địa và loài ngoại lai, một mảnh vườn là một hệ."
     mo_ta_en: "Food chains, native and introduced species, a garden as a system."
     gioi_thieu: "Từ một chậu cây đến một khu rừng: các loài phụ thuộc nhau thế nào."
     gioi_thieu_en: "From a plant pot to a forest: how species depend on each other."
     cap:
+      - ten: "Bậc B – lớp 1–3 (đợt 4)"
+        ten_en: "Level B – grades 1–3 (batch 4)"
+        bai:
+          - [st-09, "Ai sống trên một cái cây?", "Tìm và vẽ 4 sinh vật ở 3 tầng của cây", "Who lives in one tree?", "Find and draw 4 living things at 3 levels of a tree"]
+          - [st-10, "Lá bị gặm: ai đã ăn?", "Chia 5 lá theo kiểu vết ăn, đoán con ăn có lý do", "Nibbled leaves: who ate them?", "Sort 5 leaves by feeding mark and guess the eater"]
+          - [st-11, "Ong, bướm và hoa: ai giúp ai?", "Nói con vật nhận gì và hoa nhận gì, qua trò chơi phấn màu", "Bees, butterflies and flowers: who helps whom?", "Say what each side gets, with a chalk-dust pollen game"]
+          - [st-12, "Giun đất sau mưa: giun làm gì cho đất?", "Tả cách giun bò, tìm 1 dấu vết giun trong đất", "Earthworms after rain: what do they do for the soil?", "Describe how a worm moves and find 1 sign of worms"]
       - ten: "Bậc C – lớp 4–5 (đợt 1)"
         ten_en: "Level C – grades 4–5 (batch 1)"
         bai:
