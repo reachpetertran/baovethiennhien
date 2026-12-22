@@ -94,6 +94,13 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [tn-02, "Lá cây giống và khác nhau thế nào?", "Xếp 5 chiếc lá thành 2 nhóm và nói cách chia", "How are leaves alike and different?", "Sort 5 leaves into 2 groups and name the rule"]
           - [tn-03, "Ngồi yên 5 phút: con nghe được mấy tiếng?", "Vẽ bản đồ âm thanh 5 tiếng, chia tiếng thiên nhiên và tiếng người", "Sit still for 5 minutes: how many sounds?", "Draw a 5-sound map, nature vs human sounds"]
           - [tn-04, "Cây nhà mình thay đổi thế nào sau 1 tuần?", "Ghi 2 lần quan sát cách nhau 7 ngày, nói 1 thay đổi", "How does our plant change in a week?", "Record 2 observations 7 days apart and name 1 change"]
+      - ten: "Bậc C – lớp 4–5 (đợt 3)"
+        ten_en: "Level C – grades 4–5 (batch 3)"
+        bai:
+          - [tn-05, "Vẽ khoa học một chiếc lá", "Vẽ lá đúng tỉ lệ, ghi 4 phần và thước tỉ lệ", "A scientific drawing of a leaf", "Draw a leaf to scale with 4 labels and a scale bar"]
+          - [tn-06, "Bóng cây dài, ngắn thế nào trong một ngày?", "Đo bóng que mỗi giờ, tìm lúc bóng ngắn nhất", "How long is a shadow through the day?", "Measure a stick's shadow hourly and find the shortest"]
+          - [tn-07, "Côn trùng nào đến thăm hoa?", "Đếm 10 phút trong ô 50 × 50 cm, chia nhóm côn trùng", "Which insects visit flowers?", "A 10-minute count in a 50 × 50 cm square, sorted into groups"]
+          - [tn-08, "Cùng một chỗ, hai mùa khác nhau thế nào?", "So 2 lần ghi, chỉ ra 3 thay đổi có bằng chứng", "Same place, two seasons", "Compare 2 records and show 3 changes with evidence"]
   - so: 3
     slug: nhan-ai-dong-vat
     slug_en: kindness-to-animals
@@ -115,6 +122,13 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [dv-02, "Con vật nhà mình cần gì mỗi ngày?", "Kể 5 nhu cầu của con vật nuôi, làm 1 việc chăm sóc trong tuần", "What does our animal need every day?", "Name a pet's 5 needs and do 1 care job for a week"]
           - [dv-03, "Chim đến sân nhà mình lúc nào?", "Đếm chim bằng gạch ở 2 buổi và so sánh", "When do birds visit our yard?", "Tally birds at 2 times of day and compare"]
           - [dv-04, "Dưới chậu cây có ai ở?", "Vẽ 2 con vật sống dưới chậu và nói vì sao chúng ở đó", "Who lives under the plant pot?", "Draw 2 animals under a pot and say why they live there"]
+      - ten: "Bậc C – lớp 4–5 (đợt 3)"
+        ten_en: "Level C – grades 4–5 (batch 3)"
+        bai:
+          - [dv-05, "Ai đã đi qua đây đêm qua?", "Đọc dấu chân trong khay cát và 3 loại dấu vết khác", "Who passed by last night?", "Read footprints in a sand tray and 3 other signs"]
+          - [dv-06, "Gặp chim non rơi khỏi tổ thì làm gì?", "Phân biệt chim non ở tổ và tập bay, chọn đúng việc", "Found a baby bird: what now?", "Tell nestling from fledgling and choose the right action"]
+          - [dv-07, "Chó mèo lạ trong khu phố: an toàn và tử tế", "3 quy tắc, tư thế đứng như cái cây, xử lý khi bị cắn", "Unfamiliar dogs and cats: safe and kind", "3 rules, stand like a tree, what to do after a bite"]
+          - [dv-08, "Lập lịch chăm sóc con vật nuôi một tuần", "Bảng phân công 7 ngày, làm đủ việc của mình", "A one-week pet care roster", "A 7-day roster, and doing your own jobs"]
   - so: 4
     slug: loai-viet-nam
     slug_en: vietnam-species
