@@ -38,6 +38,8 @@ nhom:  # Phần 1 – Nhà mình và thiên nhiên (người lớn). Mỗi bài 
       - [nl-10, "Bụi mịn: khi nào đóng cửa, khi nào đeo khẩu trang", "Quyết định được việc ra ngoài theo chỉ số bụi mịn", "Fine dust: when to close windows, when to wear a mask", "Decide on going out using the fine-dust index"]
       - [nl-11, "Hóa chất trong nhà: cất, dán nhãn, xa tầm tay trẻ", "Kiểm 1 lượt tủ hóa chất trong nhà theo danh sách", "Chemicals at home: store, label, keep away from children", "Check your home's chemical cupboard with a checklist"]
       - [nl-12, "Sống gần xưởng, ruộng phun thuốc: tự bảo vệ thế nào", "Có kế hoạch 3 bước cho ngày có mùi lạ hoặc phun thuốc", "Living near workshops or sprayed fields", "Have a 3-step plan for days with odours or spraying"]
+      - [nl-17, "Nắng nóng: bảo vệ trẻ nhỏ và người già", "Có kế hoạch 4 việc cho ngày nóng, nhận ra dấu hiệu phải đi khám", "Heatwaves: protecting children and older relatives", "Have a 4-step hot-day plan and know when to seek care"]
+      - [nl-19, "Mưa lớn, ngập: an toàn điện và nước", "Có kế hoạch 3 bước: điện, đường đi, nước sạch", "Heavy rain and flooding: electrical and water safety", "Have a 3-step plan: electricity, routes, clean water"]
   - so: 4
     slug: thoi-quen-ben-vung
     slug_en: lasting-habits
@@ -50,6 +52,8 @@ nhom:  # Phần 1 – Nhà mình và thiên nhiên (người lớn). Mỗi bài 
       - [nl-14, "Đa dạng sinh học ngay ở khu nhà mình", "Ghi được 10 loài cây, con quanh nhà trong 2 tuần", "Biodiversity around your own home", "Record 10 plants and animals near home in 2 weeks"]
       - [nl-15, "Đi chơi mà vẫn để cảnh quan sạch", "Chuẩn bị bộ đồ đi chơi không để lại rác", "Enjoying the outdoors and leaving it clean", "Pack a no-trace outing kit"]
       - [nl-16, "Truyền thói quen tử tế với tự nhiên cho con", "Chọn 1 thói quen làm cùng con trong 4 tuần", "Passing kind habits towards nature to your child", "Pick 1 habit to practise with your child for 4 weeks"]
+      - [nl-18, "Làm mát nhà mà không cần thêm máy lạnh", "Làm 3 việc làm mát nhà, đo nhiệt độ trước và sau", "Cooling your home without adding air conditioning", "Do 3 cooling actions and measure before and after"]
+      - [nl-20, "Cây xanh quanh nhà: chọn, trồng, chăm", "Chọn chỗ và loại cây theo 5 câu hỏi, lập lịch tưới", "Trees around the home: choosing, planting, caring", "Choose spot and tree with 5 questions, set a watering plan"]
 
 mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
   - so: 1

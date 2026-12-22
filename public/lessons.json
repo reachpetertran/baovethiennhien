@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 68,
+ "so_bai": 72,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -663,6 +663,66 @@
    "url": "https://baovethiennhien.com/nha-minh/nl-16/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/"
+  },
+  {
+   "id": "nl-3/nl-17",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Nắng nóng: bảo vệ trẻ nhỏ và người già trong nhà",
+   "mo_ta": "Vì sao trẻ nhỏ và người già chịu nóng kém hơn, 4 dấu hiệu mất nước ở bé, khi nào phải đi viện ngay, và kế hoạch 4 việc cho ngày nắng nóng.",
+   "muc_tieu": [
+    "Có kế hoạch 4 việc cho ngày nắng nóng và nhận ra được dấu hiệu phải đưa trẻ đi khám ngay"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-17/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-17/"
+  },
+  {
+   "id": "nl-4/nl-18",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Làm mát nhà mà không cần thêm máy lạnh",
+   "mo_ta": "Che nắng cửa sổ hướng đông, tây; đón gió xuyên phòng; dùng quạt đúng cách: gió 0,5 m/giây làm người thấy mát hơn khoảng 3°C. Ba việc làm thử trong tuần.",
+   "muc_tieu": [
+    "Chọn và làm được 3 việc làm mát nhà không tốn điện thêm, rồi đo nhiệt độ phòng trước và sau"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-18/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-18/"
+  },
+  {
+   "id": "nl-3/nl-19",
+   "khoa": "nl-3",
+   "cap": null,
+   "tieu_de": "Mưa lớn, ngập: an toàn điện và nước cho cả nhà",
+   "mo_ta": "Nước chảy chỉ 15 cm đã có thể làm người ngã, 30 cm cuốn trôi xe. Ba quy tắc điện khi nhà ngập, và sau khi nước rút thì làm gì trước.",
+   "muc_tieu": [
+    "Có kế hoạch 3 bước cho nhà khi mưa lớn, ngập: điện, đường đi, nước sạch"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-19/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-19/"
+  },
+  {
+   "id": "nl-4/nl-20",
+   "khoa": "nl-4",
+   "cap": null,
+   "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+   "mo_ta": "Một tổng hợp 308 nghiên cứu cho thấy khu rừng đô thị mát hơn khu không có cây xanh trung bình 1,6°C. Chọn chỗ trồng che nắng hướng tây, tránh dây điện, chọn cây bản địa, và chăm 2 năm đầu.",
+   "muc_tieu": [
+    "Chọn được vị trí và loại cây phù hợp cho nhà mình theo 5 câu hỏi, và lập lịch tưới 2 năm đầu"
+   ],
+   "tuoi": "nguoi-lon",
+   "phut": 15,
+   "url": "https://baovethiennhien.com/nha-minh/nl-20/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-20/"
   },
   {
    "id": "nh-b/nh-01",
