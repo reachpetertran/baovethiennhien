@@ -564,12 +564,12 @@ def build(out, preview):
                  '<li><strong>Đợt 1</strong>: 4 bài Đất, nước, trời (lớp 4–5) và 4 bài nhóm 1 Góc nhìn nền tảng – đã đăng 12/2026.</li>'
                  '<li><strong>Nhóm 2–4</strong> cho người lớn: ăn uống và tiêu dùng, quanh nhà và nơi làm việc, thói quen dài hạn – đã đăng 12/2026.</li>'
                  '<li><strong>Đợt đầu của 6 mạch còn lại</strong> (Sổ thiên nhiên, Nhân ái với động vật, Loài đặc trưng Việt Nam, Hệ sinh thái, Nhà mình nhẹ tay, Nhà khoa học công dân) – đã đăng 12/2026, chưa dạy thử.</li>'
-                 '<li><strong>Dạy thử tại nhà</strong> từ 02/2027, sửa bài theo kết quả; sau đó viết các bậc tiếp theo của mỗi mạch.</li>',
+                 '<li><strong>Dạy thử tại nhà</strong> từ 01/2027, sửa bài theo kết quả; sau đó viết các bậc tiếp theo của mỗi mạch.</li>',
                  '<li><strong>Infrastructure, logo, design</strong> – December 2026.</li>'
                  '<li><strong>Batch 1</strong>: 4 Earth, water, sky lessons (grades 4–5) and 4 Foundations articles – published December 2026.</li>'
                  '<li><strong>Groups 2–4</strong> for adults: food and shopping, around home and work, lasting habits – published December 2026.</li>'
                  '<li><strong>First batch of the other 6 strands</strong> (Nature notebook, Kindness to animals, Species of Vietnam, Ecosystems, A gentle home, Citizen scientists) – published December 2026, not yet tried at home.</li>'
-                 '<li><strong>Home trials</strong> from February 2027, then revise lessons; after that, the next levels of each strand.</li>') + '</ol>')
+                 '<li><strong>Home trials</strong> from January 2027, then revise lessons; after that, the next levels of each strand.</li>') + '</ol>')
         s += f'<h2 class="lt-mach">{k("Phần 1 – Nhà mình và thiên nhiên", "Part 1 – Home and nature")}</h2>'
         for n in nhom:
             s += f'<h3 class="cap-h">{n["so"]}. <a href="{n["duong_dan"][en]}">{e(n[k("ten", "ten_en")])}</a></h3>' + dong_bai(n['bai'], en, 'Bạn làm được', 'You can')
