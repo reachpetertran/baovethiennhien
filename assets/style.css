@@ -344,3 +344,5 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .phan-h{display:flex;align-items:center;gap:.6rem}
 .o-an-toan{border-left:8px solid var(--coral-500)}
 .nhom-nl .card{border-top-color:var(--m)}
+.ghep{margin-top:1rem}.ghep ul{margin:.3rem 0 0;padding-left:1.1rem}.ghep .ma,.ghep-bang .ma{font-size:.8em;color:#5a6478;margin-left:.3em}
+.ghep-bang{width:100%;border-collapse:collapse;margin:1rem 0}.ghep-bang th,.ghep-bang td{border:1px solid #c9d3e0;padding:.5rem;vertical-align:top;text-align:left}.ghep-bang ul{margin:0;padding-left:1rem}

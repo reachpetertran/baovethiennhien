@@ -17,7 +17,12 @@
    "phut": 25,
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-01/"
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-01/",
+   "bo_me": {
+    "id": "nl-1/nl-02",
+    "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-02/"
+   }
   },
   {
    "id": "dn-c/dn-02",
@@ -32,7 +37,12 @@
    "phut": 25,
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-02/"
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-02/",
+   "bo_me": {
+    "id": "nl-1/nl-02",
+    "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-02/"
+   }
   },
   {
    "id": "dn-c/dn-03",
@@ -47,7 +57,12 @@
    "phut": 25,
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-03/"
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-03/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "dn-c/dn-04",
@@ -62,7 +77,12 @@
    "phut": 25,
    "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-04/"
+   "url_en": "https://baovethiennhien.com/en/earth-water-sky/dn-04/",
+   "bo_me": {
+    "id": "nl-3/nl-17",
+    "tieu_de": "Nắng nóng: bảo vệ trẻ nhỏ và người già trong nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-17/"
+   }
   },
   {
    "id": "st-c/st-01",
@@ -77,7 +97,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-01/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-01/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "st-d/st-05",
@@ -92,7 +117,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-05/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-05/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "st-c/st-02",
@@ -107,7 +137,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-02/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-02/",
+   "bo_me": {
+    "id": "nl-1/nl-01",
+    "tieu_de": "Thiên nhiên là hạ tầng sức khỏe của nhà mình",
+    "url": "https://baovethiennhien.com/nha-minh/nl-01/"
+   }
   },
   {
    "id": "st-d/st-06",
@@ -122,7 +157,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-06/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-06/",
+   "bo_me": {
+    "id": "nl-1/nl-01",
+    "tieu_de": "Thiên nhiên là hạ tầng sức khỏe của nhà mình",
+    "url": "https://baovethiennhien.com/nha-minh/nl-01/"
+   }
   },
   {
    "id": "st-c/st-03",
@@ -137,7 +177,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-03/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-03/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "st-d/st-07",
@@ -152,7 +197,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-07/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-07/",
+   "bo_me": {
+    "id": "nl-3/nl-19",
+    "tieu_de": "Mưa lớn, ngập: an toàn điện và nước cho cả nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-19/"
+   }
   },
   {
    "id": "st-c/st-04",
@@ -167,7 +217,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-04/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-04/",
+   "bo_me": {
+    "id": "nl-2/nl-07",
+    "tieu_de": "Phân loại rác ở nhà theo 3 nhóm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-07/"
+   }
   },
   {
    "id": "st-d/st-08",
@@ -182,7 +237,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/he-sinh-thai/st-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/ecosystems/st-08/"
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-08/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "kc-d/kc-01",
@@ -197,7 +257,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-01/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-01/",
+   "bo_me": {
+    "id": "nl-1/nl-04",
+    "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-04/"
+   }
   },
   {
    "id": "kc-e/kc-05",
@@ -212,7 +277,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-05/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-05/",
+   "bo_me": {
+    "id": "nl-1/nl-04",
+    "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-04/"
+   }
   },
   {
    "id": "kc-d/kc-02",
@@ -227,7 +297,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-02/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-02/",
+   "bo_me": {
+    "id": "nl-1/nl-04",
+    "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-04/"
+   }
   },
   {
    "id": "kc-e/kc-06",
@@ -242,7 +317,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-06/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-06/",
+   "bo_me": {
+    "id": "nl-2/nl-07",
+    "tieu_de": "Phân loại rác ở nhà theo 3 nhóm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-07/"
+   }
   },
   {
    "id": "kc-d/kc-03",
@@ -257,7 +337,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-03/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-03/",
+   "bo_me": {
+    "id": "nl-1/nl-04",
+    "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-04/"
+   }
   },
   {
    "id": "kc-e/kc-07",
@@ -272,7 +357,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-07/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-07/",
+   "bo_me": {
+    "id": "nl-1/nl-04",
+    "tieu_de": "Đọc tin môi trường: ai nói, bằng chứng đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-04/"
+   }
   },
   {
    "id": "kc-d/kc-04",
@@ -287,7 +377,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-04/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-04/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "kc-e/kc-08",
@@ -302,7 +397,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-08/"
+   "url_en": "https://baovethiennhien.com/en/citizen-science/kc-08/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
   },
   {
    "id": "lo-c/lo-01",
@@ -317,7 +417,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-01/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-01/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "lo-d/lo-05",
@@ -332,7 +437,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-05/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-05/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "lo-c/lo-02",
@@ -347,7 +457,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-02/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-02/",
+   "bo_me": {
+    "id": "nl-4/nl-15",
+    "tieu_de": "Đi chơi để lại cảnh quan sạch",
+    "url": "https://baovethiennhien.com/nha-minh/nl-15/"
+   }
   },
   {
    "id": "lo-d/lo-06",
@@ -362,7 +477,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-06/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-06/",
+   "bo_me": {
+    "id": "nl-4/nl-15",
+    "tieu_de": "Đi chơi để lại cảnh quan sạch",
+    "url": "https://baovethiennhien.com/nha-minh/nl-15/"
+   }
   },
   {
    "id": "lo-c/lo-03",
@@ -377,7 +497,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-03/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-03/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "lo-d/lo-07",
@@ -392,7 +517,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-07/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-07/",
+   "bo_me": {
+    "id": "nl-4/nl-15",
+    "tieu_de": "Đi chơi để lại cảnh quan sạch",
+    "url": "https://baovethiennhien.com/nha-minh/nl-15/"
+   }
   },
   {
    "id": "lo-c/lo-04",
@@ -407,7 +537,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-04/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-04/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "lo-d/lo-08",
@@ -422,7 +557,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/loai-viet-nam/lo-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-08/"
+   "url_en": "https://baovethiennhien.com/en/vietnam-species/lo-08/",
+   "bo_me": {
+    "id": "nl-4/nl-20",
+    "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-20/"
+   }
   },
   {
    "id": "nl-1/nl-01",
@@ -437,7 +577,24 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-01/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-01/",
+   "cung_con": [
+    {
+     "id": "tn-c/tn-08",
+     "tieu_de": "Cùng một chỗ, hai mùa khác nhau thế nào?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-08/"
+    },
+    {
+     "id": "st-c/st-02",
+     "tieu_de": "Vì sao chuỗi thức ăn nào cũng bắt đầu từ cây xanh?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-02/"
+    },
+    {
+     "id": "st-d/st-06",
+     "tieu_de": "Vì sao hổ ít, cỏ nhiều? Kim tự tháp năng lượng bằng hạt gạo",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-06/"
+    }
+   ]
   },
   {
    "id": "nl-2/nl-05",
@@ -452,7 +609,19 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-05/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-05/",
+   "cung_con": [
+    {
+     "id": "nh-b/nh-04",
+     "tieu_de": "Một tuần nhà mình mang về bao nhiêu túi ni lông?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-04/"
+    },
+    {
+     "id": "nh-c/nh-07",
+     "tieu_de": "Hỏng rồi: sửa, dùng lại, cho hay bỏ?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-07/"
+    }
+   ]
   },
   {
    "id": "nl-3/nl-09",
@@ -467,7 +636,14 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-09/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-09/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-09/",
+   "cung_con": [
+    {
+     "id": "tn-b/tn-03",
+     "tieu_de": "Ngồi yên 5 phút: con nghe được mấy tiếng?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-03/"
+    }
+   ]
   },
   {
    "id": "nl-4/nl-13",
@@ -482,7 +658,19 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-13/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-13/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-13/",
+   "cung_con": [
+    {
+     "id": "nh-b/nh-03",
+     "tieu_de": "Phòng không người, đèn có sáng không?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-03/"
+    },
+    {
+     "id": "nh-c/nh-05",
+     "tieu_de": "Hóa đơn điện nhà mình nói gì? Tính số điện mỗi ngày",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-05/"
+    }
+   ]
   },
   {
    "id": "nl-1/nl-02",
@@ -497,7 +685,29 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-02/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-02/",
+   "cung_con": [
+    {
+     "id": "dn-c/dn-01",
+     "tieu_de": "Mưa rơi đi đâu? Đo mưa bằng cái chai",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-01/"
+    },
+    {
+     "id": "dn-c/dn-02",
+     "tieu_de": "Mưa xuống sân xi măng và đất vườn: nước đi đâu?",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-02/"
+    },
+    {
+     "id": "nh-b/nh-01",
+     "tieu_de": "Vòi nước mở 1 phút chảy ra bao nhiêu?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-01/"
+    },
+    {
+     "id": "nh-c/nh-06",
+     "tieu_de": "Vòi rỉ từng giọt: một ngày mất bao nhiêu nước?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-06/"
+    }
+   ]
   },
   {
    "id": "nl-2/nl-06",
@@ -542,7 +752,94 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-14/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-14/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-14/",
+   "cung_con": [
+    {
+     "id": "dn-c/dn-03",
+     "tieu_de": "Đất nhà mình gồm những gì?",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-03/"
+    },
+    {
+     "id": "tn-b/tn-01",
+     "tieu_de": "Ô đất một mét vuông có những ai?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-01/"
+    },
+    {
+     "id": "tn-b/tn-02",
+     "tieu_de": "Lá cây giống và khác nhau thế nào?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-02/"
+    },
+    {
+     "id": "tn-c/tn-07",
+     "tieu_de": "Côn trùng nào đến thăm hoa? Đếm 10 phút",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-07/"
+    },
+    {
+     "id": "dv-b/dv-01",
+     "tieu_de": "Đàn kiến đi đâu?",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-01/"
+    },
+    {
+     "id": "dv-b/dv-03",
+     "tieu_de": "Chim đến sân nhà mình lúc nào?",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-03/"
+    },
+    {
+     "id": "dv-b/dv-04",
+     "tieu_de": "Dưới chậu cây có ai ở?",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-04/"
+    },
+    {
+     "id": "dv-c/dv-05",
+     "tieu_de": "Ai đã đi qua đây đêm qua? Đọc dấu vết con vật",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-05/"
+    },
+    {
+     "id": "lo-c/lo-01",
+     "tieu_de": "Sao la: vì sao một con vật nặng như người lớn lại khó thấy đến vậy?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-01/"
+    },
+    {
+     "id": "lo-c/lo-03",
+     "tieu_de": "Sếu đầu đỏ: con chim bay to bằng cả người lớn",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-03/"
+    },
+    {
+     "id": "lo-c/lo-04",
+     "tieu_de": "Rùa Trung Bộ: vì sao gần như không còn thấy ngoài tự nhiên?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-04/"
+    },
+    {
+     "id": "lo-d/lo-05",
+     "tieu_de": "Chà vá chân nâu: vì sao một loài lên mức Cực kỳ nguy cấp?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-05/"
+    },
+    {
+     "id": "st-c/st-01",
+     "tieu_de": "Ai ăn ai trong vườn nhà mình?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-01/"
+    },
+    {
+     "id": "st-c/st-03",
+     "tieu_de": "Ốc bươu vàng: loài từ xa đến thay đổi ruộng lúa thế nào?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-03/"
+    },
+    {
+     "id": "st-d/st-05",
+     "tieu_de": "Từ chuỗi đến lưới thức ăn: rút một loài ra thì sao?",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-05/"
+    },
+    {
+     "id": "st-d/st-08",
+     "tieu_de": "Chỗ nào nhiều loài hơn? Đo đa dạng cây trong ô vuông",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-08/"
+    },
+    {
+     "id": "kc-d/kc-04",
+     "tieu_de": "Lịch của một cái cây: ghi vật hậu mỗi tuần",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-04/"
+    }
+   ]
   },
   {
    "id": "nl-1/nl-03",
@@ -572,7 +869,29 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-07/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-07/",
+   "cung_con": [
+    {
+     "id": "st-c/st-04",
+     "tieu_de": "Lá rụng đi đâu? Thí nghiệm 2 tuần với 2 chậu đất",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-04/"
+    },
+    {
+     "id": "nh-b/nh-02",
+     "tieu_de": "Rác nhà mình chia thành mấy nhóm?",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-02/"
+    },
+    {
+     "id": "nh-c/nh-08",
+     "tieu_de": "Thiết kế góc phân loại rác cho bếp nhà mình",
+     "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-08/"
+    },
+    {
+     "id": "kc-e/kc-06",
+     "tieu_de": "Khảo sát rác trên 100 m đường: đếm có quy trình",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-06/"
+    }
+   ]
   },
   {
    "id": "nl-3/nl-11",
@@ -602,7 +921,24 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-15/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-15/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-15/",
+   "cung_con": [
+    {
+     "id": "lo-c/lo-02",
+     "tieu_de": "Voọc Cát Bà: khi cả loài chỉ còn khoảng 80 con",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-02/"
+    },
+    {
+     "id": "lo-d/lo-06",
+     "tieu_de": "Rùa biển xanh: tin vui khi bảo tồn có kết quả",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-06/"
+    },
+    {
+     "id": "lo-d/lo-07",
+     "tieu_de": "Bò biển: con thú ăn cỏ dưới biển cần gì để sống?",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-07/"
+    }
+   ]
   },
   {
    "id": "nl-1/nl-04",
@@ -617,7 +953,34 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-04/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-04/",
+   "cung_con": [
+    {
+     "id": "kc-d/kc-01",
+     "tieu_de": "Đếm chim theo quy trình: vì sao nhà khoa học cần 'cùng giờ, cùng chỗ, cùng cách'?",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-01/"
+    },
+    {
+     "id": "kc-d/kc-02",
+     "tieu_de": "Hai người đếm cùng lúc có ra cùng một số không?",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-02/"
+    },
+    {
+     "id": "kc-d/kc-03",
+     "tieu_de": "Ứng dụng nhận dạng loài: dùng thế nào cho đúng và giữ riêng tư?",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-03/"
+    },
+    {
+     "id": "kc-e/kc-05",
+     "tieu_de": "Từ thắc mắc đến câu hỏi nghiên cứu đo được",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-05/"
+    },
+    {
+     "id": "kc-e/kc-07",
+     "tieu_de": "Biểu đồ trung thực: cùng số liệu, hai cách vẽ",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-07/"
+    }
+   ]
   },
   {
    "id": "nl-2/nl-08",
@@ -662,7 +1025,34 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-16/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-16/",
+   "cung_con": [
+    {
+     "id": "dv-b/dv-02",
+     "tieu_de": "Con vật nhà mình cần gì mỗi ngày?",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-02/"
+    },
+    {
+     "id": "dv-c/dv-06",
+     "tieu_de": "Gặp chim non rơi khỏi tổ thì làm gì?",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-06/"
+    },
+    {
+     "id": "dv-c/dv-07",
+     "tieu_de": "Chó mèo lạ trong khu phố: an toàn và tử tế",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-07/"
+    },
+    {
+     "id": "dv-c/dv-08",
+     "tieu_de": "Lập lịch chăm sóc con vật nuôi một tuần",
+     "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-08/"
+    },
+    {
+     "id": "kc-e/kc-08",
+     "tieu_de": "Hành động rồi đo: việc mình làm có tác dụng không?",
+     "url": "https://baovethiennhien.com/khoa-hoc-cong-dan/kc-08/"
+    }
+   ]
   },
   {
    "id": "nl-3/nl-17",
@@ -677,7 +1067,14 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-17/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-17/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-17/",
+   "cung_con": [
+    {
+     "id": "dn-c/dn-04",
+     "tieu_de": "Gió và mùa: bảng thời tiết 7 ngày",
+     "url": "https://baovethiennhien.com/dat-nuoc-troi/dn-04/"
+    }
+   ]
   },
   {
    "id": "nl-4/nl-18",
@@ -692,7 +1089,14 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-18/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-18/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-18/",
+   "cung_con": [
+    {
+     "id": "tn-c/tn-06",
+     "tieu_de": "Bóng cây dài, ngắn thế nào trong một ngày?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-06/"
+    }
+   ]
   },
   {
    "id": "nl-3/nl-19",
@@ -707,7 +1111,14 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-19/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-19/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-19/",
+   "cung_con": [
+    {
+     "id": "st-d/st-07",
+     "tieu_de": "Rừng ngập mặn chắn sóng thế nào? Thí nghiệm trong khay",
+     "url": "https://baovethiennhien.com/he-sinh-thai/st-07/"
+    }
+   ]
   },
   {
    "id": "nl-4/nl-20",
@@ -722,7 +1133,24 @@
    "phut": 15,
    "url": "https://baovethiennhien.com/nha-minh/nl-20/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-20/"
+   "url_en": "https://baovethiennhien.com/en/home-and-nature/nl-20/",
+   "cung_con": [
+    {
+     "id": "tn-b/tn-04",
+     "tieu_de": "Cây nhà mình thay đổi thế nào sau 1 tuần?",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-04/"
+    },
+    {
+     "id": "tn-c/tn-05",
+     "tieu_de": "Vẽ khoa học một chiếc lá: vẽ đúng, không vẽ đẹp",
+     "url": "https://baovethiennhien.com/so-thien-nhien/tn-05/"
+    },
+    {
+     "id": "lo-d/lo-08",
+     "tieu_de": "Pơ mu: cây có thể sống hơn 1.000 năm",
+     "url": "https://baovethiennhien.com/loai-viet-nam/lo-08/"
+    }
+   ]
   },
   {
    "id": "nh-b/nh-01",
@@ -737,7 +1165,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-01/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-01/",
+   "bo_me": {
+    "id": "nl-1/nl-02",
+    "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-02/"
+   }
   },
   {
    "id": "nh-c/nh-05",
@@ -752,7 +1185,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-05/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-05/",
+   "bo_me": {
+    "id": "nl-4/nl-13",
+    "tieu_de": "Tiết kiệm điện: chỗ nào thật sự tốn tiền",
+    "url": "https://baovethiennhien.com/nha-minh/nl-13/"
+   }
   },
   {
    "id": "nh-b/nh-02",
@@ -767,7 +1205,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-02/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-02/",
+   "bo_me": {
+    "id": "nl-2/nl-07",
+    "tieu_de": "Phân loại rác ở nhà theo 3 nhóm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-07/"
+   }
   },
   {
    "id": "nh-c/nh-06",
@@ -782,7 +1225,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-06/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-06/",
+   "bo_me": {
+    "id": "nl-1/nl-02",
+    "tieu_de": "Nước nhà mình từ đâu tới, đi đâu",
+    "url": "https://baovethiennhien.com/nha-minh/nl-02/"
+   }
   },
   {
    "id": "nh-b/nh-03",
@@ -797,7 +1245,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-03/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-03/",
+   "bo_me": {
+    "id": "nl-4/nl-13",
+    "tieu_de": "Tiết kiệm điện: chỗ nào thật sự tốn tiền",
+    "url": "https://baovethiennhien.com/nha-minh/nl-13/"
+   }
   },
   {
    "id": "nh-c/nh-07",
@@ -812,7 +1265,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-07/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-07/",
+   "bo_me": {
+    "id": "nl-2/nl-05",
+    "tieu_de": "Bớt nhựa dùng một lần ở bếp và khi đi chợ",
+    "url": "https://baovethiennhien.com/nha-minh/nl-05/"
+   }
   },
   {
    "id": "nh-b/nh-04",
@@ -827,7 +1285,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-04/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-04/",
+   "bo_me": {
+    "id": "nl-2/nl-05",
+    "tieu_de": "Bớt nhựa dùng một lần ở bếp và khi đi chợ",
+    "url": "https://baovethiennhien.com/nha-minh/nl-05/"
+   }
   },
   {
    "id": "nh-c/nh-08",
@@ -842,7 +1305,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-08/"
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-08/",
+   "bo_me": {
+    "id": "nl-2/nl-07",
+    "tieu_de": "Phân loại rác ở nhà theo 3 nhóm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-07/"
+   }
   },
   {
    "id": "dv-b/dv-01",
@@ -857,7 +1325,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-01/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-01/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "dv-c/dv-05",
@@ -872,7 +1345,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-05/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-05/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "dv-b/dv-02",
@@ -887,7 +1365,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-02/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-02/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
   },
   {
    "id": "dv-c/dv-06",
@@ -902,7 +1385,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-06/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-06/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
   },
   {
    "id": "dv-b/dv-03",
@@ -917,7 +1405,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-03/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-03/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "dv-c/dv-07",
@@ -932,7 +1425,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-07/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-07/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
   },
   {
    "id": "dv-b/dv-04",
@@ -947,7 +1445,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-04/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-04/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "dv-c/dv-08",
@@ -962,7 +1465,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/nhan-ai-dong-vat/dv-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-08/"
+   "url_en": "https://baovethiennhien.com/en/kindness-to-animals/dv-08/",
+   "bo_me": {
+    "id": "nl-4/nl-16",
+    "tieu_de": "Truyền thói quen tử tế với tự nhiên cho con",
+    "url": "https://baovethiennhien.com/nha-minh/nl-16/"
+   }
   },
   {
    "id": "tn-b/tn-01",
@@ -977,7 +1485,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-01/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-01/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-01/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "tn-c/tn-05",
@@ -992,7 +1505,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-05/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-05/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-05/",
+   "bo_me": {
+    "id": "nl-4/nl-20",
+    "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-20/"
+   }
   },
   {
    "id": "tn-b/tn-02",
@@ -1007,7 +1525,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-02/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-02/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-02/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "tn-c/tn-06",
@@ -1022,7 +1545,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-06/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-06/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-06/",
+   "bo_me": {
+    "id": "nl-4/nl-18",
+    "tieu_de": "Làm mát nhà mà không cần thêm máy lạnh",
+    "url": "https://baovethiennhien.com/nha-minh/nl-18/"
+   }
   },
   {
    "id": "tn-b/tn-03",
@@ -1037,7 +1565,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-03/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-03/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-03/",
+   "bo_me": {
+    "id": "nl-3/nl-09",
+    "tieu_de": "Tiếng ồn và giấc ngủ của cả nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-09/"
+   }
   },
   {
    "id": "tn-c/tn-07",
@@ -1052,7 +1585,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-07/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-07/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-07/",
+   "bo_me": {
+    "id": "nl-4/nl-14",
+    "tieu_de": "Tôn trọng đa dạng sinh học ngay ở khu nhà",
+    "url": "https://baovethiennhien.com/nha-minh/nl-14/"
+   }
   },
   {
    "id": "tn-b/tn-04",
@@ -1067,7 +1605,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-04/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-04/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-04/",
+   "bo_me": {
+    "id": "nl-4/nl-20",
+    "tieu_de": "Cây xanh quanh nhà: chọn, trồng, chăm",
+    "url": "https://baovethiennhien.com/nha-minh/nl-20/"
+   }
   },
   {
    "id": "tn-c/tn-08",
@@ -1082,7 +1625,12 @@
    "phut": 20,
    "url": "https://baovethiennhien.com/so-thien-nhien/tn-08/",
    "chua_day_thu": true,
-   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-08/"
+   "url_en": "https://baovethiennhien.com/en/nature-notebook/tn-08/",
+   "bo_me": {
+    "id": "nl-1/nl-01",
+    "tieu_de": "Thiên nhiên là hạ tầng sức khỏe của nhà mình",
+    "url": "https://baovethiennhien.com/nha-minh/nl-01/"
+   }
   }
  ]
 }

@@ -55,6 +55,7 @@ HEADERS = '''/*
 e = html.escape
 PHIEN_BAN_CSS = hashlib.sha1(b''.join(open(os.path.join(GOC, 'assets', f), 'rb').read() for f in ('style.css', 'in.js'))).hexdigest()[:8]
 NHANH = {}
+GHEP = {}  # bài cho con -> bài nl bố mẹ đọc trước (data/ghep.yaml)
 TIEN_TO = {'nl-': NM}
 
 
@@ -253,6 +254,13 @@ def ghi_lessons_json(out, dang):
                  chua_day_thu=bool(m.get('chua_day_thu', True)))
         if b.cap and b.cap.dang:
             x['url_en'] = SITE + b.cap.url
+        vi = {y.id: y for y in dang if y.dang and y.lang == 'vi'}
+        if GHEP.get(b.id) in vi:
+            bm = vi[GHEP[b.id]]
+            x['bo_me'] = dict(id=f'{bm.meta["khoa"]}/{bm.id}', tieu_de=bm.title, url=SITE + bm.url)
+        cc = [vi[k] for k, v in GHEP.items() if v == b.id and k in vi]
+        if cc:
+            x['cung_con'] = [dict(id=f'{y.meta["khoa"]}/{y.id}', tieu_de=y.title, url=SITE + y.url) for y in cc]
         bai.append(x)
     d = dict(phien_ban='v1', site=TEN, giay_phep=GIAY_PHEP[0], so_bai=len(bai), bai=bai)
     with open(os.path.join(out, 'lessons.json'), 'w', encoding='utf-8') as f:
@@ -310,6 +318,7 @@ def build(out, preview):
     slug_en = {m['slug']: m['slug_en'] for m in mach}
     slug_en[NM] = 'home-and-nature'
     ds = doc_bai(slug_en)
+    GHEP.clear(); GHEP.update(yaml.safe_load(open(os.path.join(GOC, 'data', 'ghep.yaml'), encoding='utf-8')) or {})
     loi_tong, dang = [], []
     for b in ds:
         if b.dang:
@@ -378,6 +387,19 @@ def build(out, preview):
             if n:
                 body = (f'<p class="small no-print"><a href="{P["nm"][en]}">{"Home and nature" if en else "Nhà mình và thiên nhiên"}</a> › '
                         f'<a href="{n["duong_dan"][en]}">{e(n["ten_en" if en else "ten"])}</a></p>' + body)
+        lg = 'en' if en else 'vi'
+        if not nl and GHEP.get(b.id):
+            bm = theo_id.get((lg, GHEP[b.id]))
+            if bm and bm.dang:
+                body += (f'<aside class="box ghep no-print"><strong>{"Parents read first" if en else "Bố mẹ đọc trước"}:</strong> '
+                         f'<a href="{bm.url}">{e(bm.title)}</a> <span class="ma">{e(bm.id)}</span></aside>')
+        if nl:
+            cc = [theo_id.get((lg, k)) for k, v in GHEP.items() if v == b.id]
+            cc = [x for x in cc if x and x.dang]
+            if cc:
+                body += (f'<aside class="box ghep no-print"><strong>{"Do it with your child" if en else "Làm cùng con"}:</strong><ul class="small">'
+                         + ''.join(f'<li><a href="{x.url}">{e(x.title)}</a> <span class="ma">{e(x.id)}</span> · {e(str(x.meta.get("tuoi", "")).replace("-", "–"))} {"yrs" if en else "tuổi"}</li>' for x in cc)
+                         + '</ul></aside>')
         if b.dang:
             body += truoc_sau(b, en)
         alt = b.cap.url if b.cap and b.cap in dang else None
@@ -428,14 +450,14 @@ def build(out, preview):
          '<div class="card"><h3>Một bài trông thế nào?</h3><ul class="small"><li>Tóm tắt 3 dòng, gắn với nhà mình.</li>'
          '<li>Bằng chứng nói gì, kèm nhãn Đã xác nhận / Suy luận và nguồn.</li><li>Hay hiểu sai.</li>'
          '<li>Làm gì tuần này: 3 việc, có ít nhất 1 việc không tốn tiền.</li><li>Khi học cùng con: nối sang bài cho trẻ.</li></ul></div>'
-         f'<p><a href="{P["at"][0]}">Góc an toàn</a> dùng chung cho mọi bài.</p>',
+         f'<p><a href="{P["at"][0]}">Góc an toàn</a> dùng chung cho mọi bài. <a href="/ghep-bai/">Bảng ghép bài</a>: mỗi bài người lớn đi với bài nào của con.</p>',
          '<h1>Home and nature</h1><p class="lead">No slogans. Each article starts from something in your home: health, '
          'water, air, costs. Then it opens out to the bigger picture.</p>'
          '<div class="mach nhom-nl">' + ''.join(the_nhom(n, True) for n in nhom) + '</div>'
          '<div class="card"><h3>What does an article look like?</h3><ul class="small"><li>A 3-line summary tied to your home.</li>'
          '<li>What the evidence says, labelled Verified / Inference with sources.</li><li>Common misunderstandings.</li>'
          '<li>This week: 3 actions, at least 1 of them free.</li><li>With your child: a link to a children\'s lesson.</li></ul></div>'
-         f'<p>The <a href="{P["at"][1]}">safety corner</a> applies to every article.</p>'))
+         f'<p>The <a href="{P["at"][1]}">safety corner</a> applies to every article. <a href="/en/matching/">Matching table</a>: which children\'s lessons go with each article.</p>'))
 
     # ---- Phần 2: Học cùng con ----
     for m in mach:
@@ -466,11 +488,33 @@ def build(out, preview):
                 f'<p class="small">{e(m["mo_ta_en" if en else "mo_ta"])}</p><p class="small muted">'
                 f'{"Level" if en else "Bậc"} {e(m["bac_en" if en else "bac"])}</p><span class="tag soon">{tt}</span></a>')
 
+    def bang_ghep(en):
+        lg = 'en' if en else 'vi'
+        k = (lambda a_, b_: b_ if en else a_)
+        hang = ''
+        for nmid in sorted({v for v in GHEP.values()}, key=lambda z: int(z.split('-')[1])):
+            bm = theo_id.get((lg, nmid))
+            if not (bm and bm.dang):
+                continue
+            con = [theo_id.get((lg, kk)) for kk, v in GHEP.items() if v == nmid]
+            con = [x for x in con if x and x.dang]
+            hang += (f'<tr><td><a href="{bm.url}">{e(bm.title)}</a> <span class="ma">{e(nmid)}</span></td><td><ul class="small">'
+                     + ''.join(f'<li><a href="{x.url}">{e(x.title)}</a> <span class="ma">{e(x.id)}</span> · {e(str(x.meta.get("tuoi", "")).replace("-", "–"))}</li>' for x in con)
+                     + '</ul></td></tr>')
+        return (f'<h1>{k("Ghép bài: bố mẹ đọc, con làm", "Matching: parents read, children do")}</h1>'
+                f'<p class="lead">{k("Mỗi dòng là một chủ đề: bên trái là bài bố mẹ đọc trước, bên phải là các bài làm cùng con. Số tuổi ở cuối mỗi bài.", "Each row is one topic: on the left the article parents read first, on the right the lessons to do with your child, with ages.")}</p>'
+                f'<table class="ghep-bang"><thead><tr><th>{k("Bố mẹ đọc trước", "Parents read first")}</th><th>{k("Làm cùng con", "Do with your child")}</th></tr></thead><tbody>{hang}</tbody></table>'
+                f'<p class="small muted">{k("Ứng dụng có thể đọc cặp ghép này trong", "Apps can read these pairs in")} <a href="/lessons.json">/lessons.json</a> ({k("trường", "fields")} bo_me, cung_con).</p>')
+
+    hai(('/ghep-bai/', '/en/matching/'), ('Ghép bài: bố mẹ đọc, con làm', 'Matching: parents read, children do'),
+        ('Bảng ghép mỗi bài người lớn với các bài làm cùng con cùng chủ đề.', 'Each adult article matched with the children\'s lessons on the same topic.'),
+        [bang_ghep(False), bang_ghep(True)], cur=False)
+
     hai('hcc', ('Học cùng con', 'Learn with your child'),
         ('Bài 20 phút để bố mẹ dẫn con quan sát, chăm sóc và hiểu thiên nhiên Việt Nam.',
          '20-minute lessons for parents to help children observe, care for and understand nature in Vietnam.'),
         ('<h1>Học cùng con</h1><p class="lead">Mỗi buổi 20 phút, vật liệu có sẵn trong nhà. Con chạm, nhìn, đo trước; '
-         'tên gọi và kiến thức đến sau.</p><div class="mach">' + ''.join(the_mach(m, False) for m in mach) + '</div>'
+         'tên gọi và kiến thức đến sau.</p><p class="box"><strong>Tìm bài bố mẹ đọc trước cho từng bài của con:</strong> <a href="/ghep-bai/">Bảng ghép bài</a>.</p><div class="mach">' + ''.join(the_mach(m, False) for m in mach) + '</div>'
          '<div class="two"><div class="card"><h3>Một bài trông thế nào?</h3><ul class="small"><li>Vừa một trang A4, 20–25 phút, có bản 10 phút.</li>'
          '<li>Một mục tiêu đo được: con làm được gì sau buổi học.</li><li>Câu hỏi cho con, kèm câu trả lời mẫu cho bố mẹ.</li>'
          '<li>Ô an toàn và biến thể "ban công, cửa sổ" cho ngày mưa.</li></ul></div>'
@@ -478,7 +522,7 @@ def build(out, preview):
          'ý nghĩa, lòng trắc ẩn và vẻ đẹp dự báo mức gắn bó với thiên nhiên; hoạt động thuần kiến thức thì không. '
          '<span class="nhan xac-nhan">Đã xác nhận</span> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5423657">Lumber, Richardson, Sheffield 2017, PLOS ONE</a></p></div></div>',
          '<h1>Learn with your child</h1><p class="lead">20 minutes a session, with things you already have. Your child touches, '
-         'looks and measures first; names and facts come after.</p><div class="mach">' + ''.join(the_mach(m, True) for m in mach) + '</div>'
+         'looks and measures first; names and facts come after.</p><p class="box"><strong>Find the parents\' article for each lesson:</strong> <a href="/en/matching/">Matching table</a>.</p><div class="mach">' + ''.join(the_mach(m, True) for m in mach) + '</div>'
          '<div class="two"><div class="card"><h3>What does a lesson look like?</h3><ul class="small"><li>One A4 page, 20–25 minutes, with a 10-minute version.</li>'
          '<li>One measurable goal: what your child can do afterwards.</li><li>Questions for your child, with model answers for parents.</li>'
          '<li>A safety box and a "balcony or window" version for rainy days.</li></ul></div>'
