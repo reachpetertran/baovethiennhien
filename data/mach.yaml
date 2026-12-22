@@ -171,6 +171,13 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [st-02, "Vì sao chuỗi thức ăn nào cũng bắt đầu từ cây xanh?", "Xếp 4 chuỗi bằng thẻ, rút thẻ cây xanh ra xem", "Why does every food chain start with a plant?", "Lay out 4 card chains and take the plant away"]
           - [st-03, "Ốc bươu vàng: loài từ xa đến thay đổi ruộng lúa thế nào?", "Phân biệt loài bản địa, ngoại lai; tự định nghĩa loài ngoại lai xâm hại", "Golden apple snail: a newcomer in rice fields", "Tell native from introduced and define an invasive species"]
           - [st-04, "Lá rụng đi đâu?", "Thí nghiệm 2 tuần với chậu đất ẩm và khô", "Where do fallen leaves go?", "A 2-week test with a damp and a dry pot"]
+      - ten: "Bậc D – lớp 6–9 (đợt 3)"
+        ten_en: "Level D – grades 6–9 (batch 3)"
+        bai:
+          - [st-05, "Từ chuỗi đến lưới thức ăn", "Dựng lưới 8 loài, rút 1 loài và dự đoán ảnh hưởng", "From chain to food web", "Build an 8-species web, remove one and predict the effects"]
+          - [st-06, "Vì sao hổ ít, cỏ nhiều?", "Kim tự tháp năng lượng bằng hạt gạo, quy tắc khoảng 10%", "Why few tigers and lots of grass?", "A rice-grain energy pyramid and the roughly-10% rule"]
+          - [st-07, "Rừng ngập mặn chắn sóng thế nào?", "Phép thử công bằng trong khay, đối chiếu nghiên cứu thật", "How do mangroves calm waves?", "A fair test in a tray, compared with real research"]
+          - [st-08, "Chỗ nào nhiều loài hơn?", "Đếm số loại cây trong 6 ô chọn ngẫu nhiên, so trung bình", "Where are there more species?", "Count plant kinds in 6 random squares and compare means"]
   - so: 6
     slug: nha-minh-nhe-tay
     slug_en: gentle-home
@@ -192,6 +199,13 @@ mach:  # Phần 2 – Học cùng con. Thứ tự = thứ tự làm.
           - [nh-02, "Rác nhà mình chia thành mấy nhóm?", "Xếp 9 món vào 3 nhóm rác, dán nhãn 3 chỗ đựng", "How many groups does our rubbish go into?", "Sort 9 items into 3 waste groups and label the bins"]
           - [nh-03, "Phòng không người, đèn có sáng không?", "Đếm đèn, quạt bật ở phòng không người qua 2 lần đi vòng", "Empty room, light still on?", "Count lights and fans on in empty rooms on 2 walks"]
           - [nh-04, "Một tuần nhà mình mang về bao nhiêu túi ni lông?", "Đếm túi ni lông 7 ngày, chọn 1 cách để tuần sau ít hơn", "How many plastic bags come home in a week?", "Count plastic bags for 7 days and choose 1 way to have fewer"]
+      - ten: "Bậc C – lớp 4–5 (đợt 3)"
+        ten_en: "Level C – grades 4–5 (batch 3)"
+        bai:
+          - [nh-05, "Hóa đơn điện nhà mình nói gì?", "Tính kWh mỗi ngày của 3 kỳ hóa đơn, tìm lý do kỳ cao nhất", "What does our electricity bill say?", "Work out kWh per day for 3 bills and explain the highest"]
+          - [nh-06, "Vòi rỉ từng giọt: một ngày mất bao nhiêu?", "Hứng 10 phút, tính ra lít mỗi ngày", "A dripping tap: how much in a day?", "Catch 10 minutes and work out litres per day"]
+          - [nh-07, "Hỏng rồi: sửa, dùng lại, cho hay bỏ?", "Đưa 5 món qua 4 câu hỏi theo thứ tự, sửa 1 món", "Broken: fix, reuse, give or throw?", "Put 5 items through 4 questions in order and fix 1"]
+          - [nh-08, "Thiết kế góc phân loại rác cho bếp", "Vẽ có kích thước, dùng thử 1 tuần, sửa theo số lỗi", "Design a kitchen sorting corner", "Draw to scale, test for a week, improve from the mistakes"]
   - so: 7
     slug: khoa-hoc-cong-dan
     slug_en: citizen-science

@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "baovethiennhien.com",
  "giay_phep": "CC BY-NC-SA 4.0",
- "so_bai": 52,
+ "so_bai": 60,
  "bai": [
   {
    "id": "dn-c/dn-01",
@@ -80,6 +80,21 @@
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-01/"
   },
   {
+   "id": "st-d/st-05",
+   "khoa": "st-d",
+   "cap": 2,
+   "tieu_de": "Từ chuỗi đến lưới thức ăn: rút một loài ra thì sao?",
+   "mo_ta": "Nối 8 thẻ sinh vật bằng dây thành lưới thức ăn, rút một loài ra và lần theo các mũi tên để dự đoán loài nào bị ảnh hưởng trước, loài nào sau.",
+   "muc_tieu": [
+    "Dựng được lưới thức ăn 8 loài với ít nhất 10 mũi tên đúng chiều và dự đoán được 2 ảnh hưởng trực tiếp, 1 ảnh hưởng gián tiếp khi rút một loài"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-05/"
+  },
+  {
    "id": "st-c/st-02",
    "khoa": "st-c",
    "cap": 1,
@@ -93,6 +108,21 @@
    "url": "https://baovethiennhien.com/he-sinh-thai/st-02/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-02/"
+  },
+  {
+   "id": "st-d/st-06",
+   "khoa": "st-d",
+   "cap": 2,
+   "tieu_de": "Vì sao hổ ít, cỏ nhiều? Kim tự tháp năng lượng bằng hạt gạo",
+   "mo_ta": "Dùng 1.000 hạt gạo làm năng lượng, chuyển lên mỗi bậc khoảng 10% để thấy vì sao càng lên cao càng ít con, và vì sao chuỗi thức ăn ít khi dài quá 4–5 bậc.",
+   "muc_tieu": [
+    "Tính được năng lượng còn lại qua 4 bậc theo quy tắc khoảng 10% và giải thích được vì sao loài ăn thịt đầu bảng luôn ít"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-06/"
   },
   {
    "id": "st-c/st-03",
@@ -110,6 +140,21 @@
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-03/"
   },
   {
+   "id": "st-d/st-07",
+   "khoa": "st-d",
+   "cap": 2,
+   "tieu_de": "Rừng ngập mặn chắn sóng thế nào? Thí nghiệm trong khay",
+   "mo_ta": "Làm sóng trong khay nước có bờ cát, so bờ trống với bờ có hàng ống hút làm rễ cây, đo vệt nước leo lên bờ, rồi đối chiếu với số liệu nghiên cứu thật.",
+   "muc_tieu": [
+    "Làm được phép thử công bằng 2 lần (bờ trống và bờ có rễ), đo được vệt nước leo lên bờ, và nêu được 2 điểm mô hình khác thực tế"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-07/"
+  },
+  {
    "id": "st-c/st-04",
    "khoa": "st-c",
    "cap": 1,
@@ -123,6 +168,21 @@
    "url": "https://baovethiennhien.com/he-sinh-thai/st-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/ecosystems/st-04/"
+  },
+  {
+   "id": "st-d/st-08",
+   "khoa": "st-d",
+   "cap": 2,
+   "tieu_de": "Chỗ nào nhiều loài hơn? Đo đa dạng cây trong ô vuông",
+   "mo_ta": "Đặt ô 50 × 50 cm ở 2 nơi (cỏ cắt thường xuyên và góc ít cắt), mỗi nơi 3 ô chọn ngẫu nhiên, đếm số loại cây và ước lượng độ che phủ, rồi so trung bình.",
+   "muc_tieu": [
+    "Đếm được số loại cây ở 6 ô chọn ngẫu nhiên tại 2 nơi, tính trung bình mỗi nơi và nêu được 1 lý do vì sao phải chọn ô ngẫu nhiên"
+   ],
+   "tuoi": "11-14",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/he-sinh-thai/st-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/ecosystems/st-08/"
   },
   {
    "id": "kc-d/kc-01",
@@ -500,6 +560,21 @@
    "url_en": "https://baovethiennhien.com/en/gentle-home/nh-01/"
   },
   {
+   "id": "nh-c/nh-05",
+   "khoa": "nh-c",
+   "cap": 2,
+   "tieu_de": "Hóa đơn điện nhà mình nói gì? Tính số điện mỗi ngày",
+   "mo_ta": "Đọc số kWh trên 3 kỳ hóa đơn, chia cho số ngày để so công bằng, rồi đoán vì sao tháng này dùng nhiều hơn.",
+   "muc_tieu": [
+    "Tính được số kWh mỗi ngày của 3 kỳ hóa đơn và nêu được 1 lý do có bằng chứng vì sao một kỳ cao hơn"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-05/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-05/"
+  },
+  {
    "id": "nh-b/nh-02",
    "khoa": "nh-b",
    "cap": 1,
@@ -513,6 +588,21 @@
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-02/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/gentle-home/nh-02/"
+  },
+  {
+   "id": "nh-c/nh-06",
+   "khoa": "nh-c",
+   "cap": 2,
+   "tieu_de": "Vòi rỉ từng giọt: một ngày mất bao nhiêu nước?",
+   "mo_ta": "Hứng nước một vòi rỉ trong 10 phút, đo bằng ml rồi nhân lên thành một ngày, một năm, và so với con số của cơ quan môi trường Mỹ.",
+   "muc_tieu": [
+    "Đo được lượng nước rỉ trong 10 phút và tính đúng ra lít mỗi ngày"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-06/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-06/"
   },
   {
    "id": "nh-b/nh-03",
@@ -530,6 +620,21 @@
    "url_en": "https://baovethiennhien.com/en/gentle-home/nh-03/"
   },
   {
+   "id": "nh-c/nh-07",
+   "khoa": "nh-c",
+   "cap": 2,
+   "tieu_de": "Hỏng rồi: sửa, dùng lại, cho hay bỏ?",
+   "mo_ta": "Đi một vòng tìm 5 món đồ hỏng hoặc không dùng, đưa mỗi món qua 4 câu hỏi theo thứ tự, rồi tự tay sửa 1 món đơn giản cùng bố mẹ.",
+   "muc_tieu": [
+    "Đưa được 5 món đồ qua 4 câu hỏi theo đúng thứ tự và sửa xong 1 món"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-07/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-07/"
+  },
+  {
    "id": "nh-b/nh-04",
    "khoa": "nh-b",
    "cap": 1,
@@ -543,6 +648,21 @@
    "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-04/",
    "chua_day_thu": true,
    "url_en": "https://baovethiennhien.com/en/gentle-home/nh-04/"
+  },
+  {
+   "id": "nh-c/nh-08",
+   "khoa": "nh-c",
+   "cap": 2,
+   "tieu_de": "Thiết kế góc phân loại rác cho bếp nhà mình",
+   "mo_ta": "Đo chỗ, vẽ phương án, dùng thử 1 tuần, đếm lỗi bỏ nhầm rồi sửa thiết kế: làm như một nhà thiết kế thật.",
+   "muc_tieu": [
+    "Vẽ được phương án góc phân loại rác có kích thước, dùng thử 1 tuần và sửa được 1 điểm dựa trên số lỗi đếm được"
+   ],
+   "tuoi": "9-11",
+   "phut": 20,
+   "url": "https://baovethiennhien.com/nha-minh-nhe-tay/nh-08/",
+   "chua_day_thu": true,
+   "url_en": "https://baovethiennhien.com/en/gentle-home/nh-08/"
   },
   {
    "id": "dv-b/dv-01",
