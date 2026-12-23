@@ -21,6 +21,8 @@ import sys
 import markdown
 import yaml
 
+import luoi_thuc_an
+
 GOC = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://baovethiennhien.com'
 TEN = 'baovethiennhien.com'
@@ -400,6 +402,8 @@ def build(out, preview):
                 body += (f'<aside class="box ghep no-print"><strong>{"Do it with your child" if en else "Làm cùng con"}:</strong><ul class="small">'
                          + ''.join(f'<li><a href="{x.url}">{e(x.title)}</a> <span class="ma">{e(x.id)}</span> · {e(str(x.meta.get("tuoi", "")).replace("-", "–"))} {"yrs" if en else "tuổi"}</li>' for x in cc)
                          + '</ul></aside>')
+        if b.dang and b.id in luoi_thuc_an.BAI:
+            body += luoi_thuc_an.noi(en)
         if b.dang:
             body += truoc_sau(b, en)
         alt = b.cap.url if b.cap and b.cap in dang else None
@@ -476,6 +480,8 @@ def build(out, preview):
                 s += '<div class="box"><p>' + k('Mạch này đang soạn. Thứ tự làm xem ở trang Lộ trình.',
                                                'This strand is in preparation. See the Roadmap for the order of work.') + \
                      f' <a href="{P["lt"][en]}">{k("Lộ trình", "Roadmap")}</a></p></div>'
+            if m['slug'] == 'he-sinh-thai':
+                s += luoi_thuc_an.noi(en)
             s += (f'<p class="small">{k("Trước mỗi buổi ngoài trời, đọc", "Before any outdoor session, read the")} '
                   f'<a href="{P["at"][en]}">{k("Góc an toàn", "safety corner")}</a>.</p>')
             bodies.append(s)
@@ -566,7 +572,7 @@ def build(out, preview):
               (P['at'][en], k('Góc an toàn', 'Safety corner'), k('Đọc trước buổi đầu', 'Read before the first session'))]
         return ('<section class="band"><div class="rong"><h2>' + k('Bắt đầu từ đâu?', 'Where to start?') + '</h2><div class="bat-dau">'
                 + ''.join(f'<a class="card" href="{u}"><strong>{e(t)}</strong><span class="small muted">{e(d)}</span></a>' for u, t, d in o)
-                + '</div></div></section>')
+                + luoi_thuc_an.the(en) + '</div></div></section>')
     chu = {}
     for en in (False, True):
         k = (lambda a, b_: b_ if en else a)
@@ -639,8 +645,13 @@ def build(out, preview):
     hai('lt', ('Lộ trình', 'Roadmap'), ('Kế hoạch tổng thể của baovethiennhien.com.', 'The overall plan for baovethiennhien.com.'),
         (lo_trinh(False), lo_trinh(True)))
 
+    # ---- Mô hình lưới thức ăn ----
+    lta = [{b.id: (b.url, e(b.title)) for b in dang if b.dang and b.lang == lg} for lg in ('vi', 'en')]
+    hai(luoi_thuc_an.DUONG, [t['ten'] for t in luoi_thuc_an.T], [t['mo'] for t in luoi_thuc_an.T], [luoi_thuc_an.than(i, lta[i]) for i in (0, 1)], cur=False)
+
     # ---- Tìm bài ----
-    chi_muc = {'vi': [], 'en': []}
+    chi_muc = {lg: [{'u': luoi_thuc_an.DUONG[i], 't': t['ten'], 'd': t['mo'], 'g': t['the'][2], 'm': ''}]
+               for i, (lg, t) in enumerate(zip(('vi', 'en'), luoi_thuc_an.T))}
     for b in dang:
         if b.dang:
             chi_muc[b.lang].append({'u': b.url, 't': b.title, 'd': str(b.meta.get('mo_ta', '')), 'g': b.mach, 'm': b.id})

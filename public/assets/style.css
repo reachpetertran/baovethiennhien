@@ -346,3 +346,31 @@ main a,main li,main td,main th{overflow-wrap:anywhere}
 .nhom-nl .card{border-top-color:var(--m)}
 .ghep{margin-top:1rem}.ghep ul{margin:.3rem 0 0;padding-left:1.1rem}.ghep .ma,.ghep-bang .ma{font-size:.8em;color:#5a6478;margin-left:.3em}
 .ghep-bang{width:100%;border-collapse:collapse;margin:1rem 0}.ghep-bang th,.ghep-bang td{border:1px solid #c9d3e0;padding:.5rem;vertical-align:top;text-align:left}.ghep-bang ul{margin:0;padding-left:1rem}
+
+/* Lưới thức ăn (luoi_thuc_an.py, luoi-thuc-an.js) */
+.wrap:has(#luoi-an){max-width:1040px}
+#luoi-an{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.4rem;align-items:start;margin:1rem 0}
+#luoi-an [hidden]{display:none}
+.hinh-luoi{margin:0}.hinh-luoi svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;background:#eef7e6;border:var(--vien) solid var(--c-line);border-radius:var(--bo)}
+/* chữ nằm trên hình để không che đầu mũi tên */
+.hinh-luoi figcaption{text-align:center;margin-top:.4rem}
+.hinh-luoi text{font-family:var(--f-title);font-weight:800;font-size:17px;fill:#1f2a48;stroke:#eef7e6;stroke-width:5px;paint-order:stroke;pointer-events:none}
+.canh line{stroke:#6f8050;stroke-width:3}.canh path{fill:#6f8050}.canh{transition:opacity .4s}.canh.mo{opacity:.18}
+.vong-l{fill:#fff;stroke:#1f2a48;stroke-width:3}
+.gach,.loai .dau{display:none}.gach{stroke:#c2264a;stroke-width:5;stroke-linecap:round}
+.co-js .loai{cursor:pointer;outline:none}.co-js .loai:hover .vong-l{fill:#fff7dd}
+.co-js .loai:focus-visible .vong-l{stroke-width:6;stroke-dasharray:7 5}
+.loai.cho .vong-l{stroke:#f5b700;stroke-width:6}
+.loai.da-bo .ve{opacity:.18}.loai.da-bo .gach{display:inline}.loai.da-bo .vong-l{stroke-dasharray:6 5}
+.loai.het .ve{opacity:.18}.loai.het .vong-l{stroke:#c2264a;stroke-dasharray:6 5}
+.loai.len .vong-l{stroke:#0b7565;stroke-width:5}.loai.xuong .vong-l{stroke:#c2264a;stroke-width:5}
+.loai.len .dau,.loai.xuong .dau{display:inline}.loai .dau path{display:none;fill:#fff}
+.loai.len .dau circle{fill:#0b7565}.loai.xuong .dau circle{fill:#c2264a}.loai.len .m-len,.loai.xuong .m-xuong{display:inline}
+.phieu-luoi{margin:0}.phieu-luoi h2{margin:0 0 .4rem;font-size:1.35rem}.phieu-luoi p{margin:.4rem 0}
+.phieu-luoi ul{margin:.5rem 0;padding-left:1.1rem}
+.chon-doan{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+#kq-doan{font-weight:700}#kq-doan.dung::before{content:"✓ "}#kq-doan.sai::before{content:"→ "}
+.bang-luoi summary{cursor:pointer;min-height:46px;display:list-item;font-family:var(--f-title);font-weight:800;font-size:1.25rem}
+.bang-luoi table{width:100%;border-collapse:collapse}.bang-luoi th,.bang-luoi td{border:1px solid var(--slate-300);padding:.5rem;text-align:left;vertical-align:top}
+@media (max-width:760px){#luoi-an{grid-template-columns:minmax(0,1fr)}
+.bang-luoi thead{display:none}.bang-luoi tr,.bang-luoi th,.bang-luoi td{display:block}.bang-luoi td{border-top:0}.bang-luoi tr{margin-bottom:.8rem}.bang-luoi td[data-nhan]::before{content:attr(data-nhan) ": ";font-weight:600}}

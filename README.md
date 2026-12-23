@@ -14,6 +14,7 @@ Website tự học miễn phí của **Peter Tran**. Bảo vệ thiên nhiên b�
 pip install markdown pyyaml cairosvg fonttools
 python3 _build/build.py            # bản công khai -> public/ (phải commit cả public/)
 python3 _build/build.py --preview  # có cả nháp -> _preview/ (không commit)
+# _build/luoi_thuc_an.py: trang mô hình /luoi-thuc-an/ (VI, EN), JS ở assets/luoi-thuc-an.js, build.py tự gọi
 python3 _build/art/logo_art.py     # 3 biến thể logo B1–B3; --chot B2 để xuất bộ logo
 ```
 
