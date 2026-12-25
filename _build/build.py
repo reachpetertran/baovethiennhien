@@ -22,6 +22,7 @@ import markdown
 import yaml
 
 import luoi_thuc_an
+import rung_3d
 
 GOC = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://baovethiennhien.com'
@@ -404,6 +405,8 @@ def build(out, preview):
                          + '</ul></aside>')
         if b.dang and b.id in luoi_thuc_an.BAI:
             body += luoi_thuc_an.noi(en)
+        if b.dang and b.id in rung_3d.BAI:
+            body += rung_3d.noi(en)
         if b.dang:
             body += truoc_sau(b, en)
         alt = b.cap.url if b.cap and b.cap in dang else None
@@ -481,7 +484,7 @@ def build(out, preview):
                                                'This strand is in preparation. See the Roadmap for the order of work.') + \
                      f' <a href="{P["lt"][en]}">{k("Lộ trình", "Roadmap")}</a></p></div>'
             if m['slug'] == 'he-sinh-thai':
-                s += luoi_thuc_an.noi(en)
+                s += luoi_thuc_an.noi(en) + rung_3d.noi(en)
             s += (f'<p class="small">{k("Trước mỗi buổi ngoài trời, đọc", "Before any outdoor session, read the")} '
                   f'<a href="{P["at"][en]}">{k("Góc an toàn", "safety corner")}</a>.</p>')
             bodies.append(s)
@@ -572,7 +575,7 @@ def build(out, preview):
               (P['at'][en], k('Góc an toàn', 'Safety corner'), k('Đọc trước buổi đầu', 'Read before the first session'))]
         return ('<section class="band"><div class="rong"><h2>' + k('Bắt đầu từ đâu?', 'Where to start?') + '</h2><div class="bat-dau">'
                 + ''.join(f'<a class="card" href="{u}"><strong>{e(t)}</strong><span class="small muted">{e(d)}</span></a>' for u, t, d in o)
-                + luoi_thuc_an.the(en) + '</div></div></section>')
+                + luoi_thuc_an.the(en) + rung_3d.the(en) + '</div></div></section>')
     chu = {}
     for en in (False, True):
         k = (lambda a, b_: b_ if en else a)
@@ -649,8 +652,13 @@ def build(out, preview):
     lta = [{b.id: (b.url, e(b.title)) for b in dang if b.dang and b.lang == lg} for lg in ('vi', 'en')]
     hai(luoi_thuc_an.DUONG, [t['ten'] for t in luoi_thuc_an.T], [t['mo'] for t in luoi_thuc_an.T], [luoi_thuc_an.than(i, lta[i]) for i in (0, 1)], cur=False)
 
+    # ---- Trò chơi 3D Rừng ngập mặn (trang tĩnh) ----
+    rung_3d.chep(out)
+    da_co.add(rung_3d.DUONG)
+
     # ---- Tìm bài ----
-    chi_muc = {lg: [{'u': luoi_thuc_an.DUONG[i], 't': t['ten'], 'd': t['mo'], 'g': t['the'][2], 'm': ''}]
+    chi_muc = {lg: [{'u': luoi_thuc_an.DUONG[i], 't': t['ten'], 'd': t['mo'], 'g': t['the'][2], 'm': ''},
+                   {'u': rung_3d.DUONG, 't': rung_3d.THE[i][0], 'd': rung_3d.THE[i][1], 'g': rung_3d.THE[i][2], 'm': ''}]
                for i, (lg, t) in enumerate(zip(('vi', 'en'), luoi_thuc_an.T))}
     for b in dang:
         if b.dang:
